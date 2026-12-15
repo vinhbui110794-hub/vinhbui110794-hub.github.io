@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Bùi Anh Vinh, Game Marketing Designer</title>
+<meta name="claude:search" content="Personal design portfolio with a pixel-game look in black and yellow. Visitors pick a stage to browse game ad banners, branding, packaging, 3D and web design work, and read the CV.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="artifact-thumbnail" href="thumb.png">
+<style>
+@font-face{font-family:'Lato';font-weight:400;font-display:swap;src:url(f/lato-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Lato';font-weight:700;font-display:swap;src:url(f/lato-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Jersey';font-weight:400 700;font-display:swap;size-adjust:118%;src:url(f/jersey-10-latin-400-normal.woff2) format('woff2')}
+:root{--ink:#18171c;--ink2:#242329;--yel:#ffc21e;--paper:#f6f4ee;--mut:#66636d;--px:'Jersey',Impact,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:66px}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.6 Lato,system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,.px{font-family:var(--px);font-weight:700;line-height:1.1}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;font:700 18px/1 var(--px);padding:14px 20px;background:var(--yel);color:var(--ink);text-decoration:none;box-shadow:0 5px 0 #a87b00;clip-path:polygon(0 4px,4px 4px,4px 0,calc(100% - 4px) 0,calc(100% - 4px) 4px,100% 4px,100% 100%,0 100%)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #a87b00}
+.btn.alt{background:var(--ink2);color:#fff;box-shadow:0 5px 0 #000}
+.dark{background:var(--ink);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+
+<style>
+.hud{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff}
+.hud .wrap{display:flex;align-items:center;gap:22px;height:56px}
+.hud .me{font:700 20px var(--px);color:var(--yel);text-decoration:none;margin-right:auto;white-space:nowrap}
+.hud nav{display:flex;gap:20px}.hud nav a{text-decoration:none;font:500 17px var(--px)}.hud nav a:hover{color:var(--yel)}
+.hud .btn{font-size:16px;padding:9px 14px;box-shadow:0 3px 0 #a87b00}
+.xp{height:5px;background:var(--ink2);position:relative}
+.xp i{position:absolute;inset:0 auto 0 0;background:var(--yel);width:0}
+.xp canvas{position:absolute;bottom:0;left:0;width:24px;height:24px;image-rendering:pixelated;pointer-events:none;opacity:0}
+@media(max-width:640px){.hud nav{display:none}}
+.hero{position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;top:-40px;right:-150px;width:460px;height:280px;transform:rotate(45deg);background:linear-gradient(var(--yel) 0 80px,transparent 80px 108px,var(--ink2) 108px 160px,transparent 160px)}
+.hero .wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:76px;position:relative;z-index:1}
+.photo{position:relative;aspect-ratio:310/337;box-shadow:14px 14px 0 var(--yel)}
+.photo img,.photo canvas{position:absolute;inset:0;width:100%;height:100%}
+.photo canvas{image-rendering:pixelated}
+.hero h1{font-size:clamp(46px,8.4vw,104px);letter-spacing:.01em}
+.role{display:inline-block;background:var(--yel);color:var(--ink);font:700 clamp(17px,2.2vw,25px)/1.3 var(--px);padding:6px 14px;margin:14px 0 20px}
+.hero p{max-width:54ch;color:#d5d3da;margin-bottom:28px}
+.cta{display:flex;gap:16px;flex-wrap:wrap}
+.ground{height:12px;background:repeating-linear-gradient(90deg,var(--ink) 0 12px,var(--yel) 12px 24px)}
+.stats{background:var(--yel)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-top:18px;padding-bottom:22px}
+.stats b{display:block;font:700 28px/1.2 var(--px)}.stats span{font-size:14px;line-height:1.4;display:block}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:44px}.photo{width:min(240px,70%)}.stats .wrap{grid-template-columns:1fr 1fr}}
+</style>
+<header class="hud"><div class="wrap"><a class="me" href="#top">BÙI ANH VINH</a>
+<nav><a href="#stages">Stages</a><a href="#lab">AI workflow</a><a href="#quest">Quest log</a><a href="#contact">Contact</a></nav>
+<button class="btn" data-cv>View CV</button></div><div class="xp" aria-hidden="true"><i></i><canvas width="8" height="8"></canvas></div></header>
+<main id="top">
+<section class="hero dark"><div class="wrap">
+<div class="photo"><img src="img/me.jpg" alt="Portrait of Bùi Anh Vinh"></div>
+<div><h1>BÙI ANH VINH</h1><div class="role">Game Marketing Graphic Designer</div>
+<p>Game ads in static, motion and 3D, from idea to final asset, fast.</p>
+<div class="cta"><a class="btn" href="#stages">▶ Press start</a><a class="btn alt" href="#contact">Hire me</a></div></div>
+</div></section>
+<div class="ground" aria-hidden="true"></div>
+<div class="stats"><div class="wrap">
+<div><b>7+ years</b><span>in graphic and motion design</span></div>
+<div><b>Since 2021</b><span>game marketing at HiveLab Vina</span></div>
+<div><b>Top clients</b><span>Netmarble, Nexon, Kakao</span></div>
+<div><b>Senior</b><span>promotion nominee, 2026</span></div>
+</div></div>
+
+<style>
+.sec{padding:72px 0}
+.head{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.head::before{content:"";width:12px;height:34px;background:var(--yel);flex:none}
+.head h2{font-size:clamp(28px,4vw,42px)}
+.head::after{content:"";flex:1;height:2px;background:currentColor;opacity:.14}
+.note{max-width:66ch;margin-bottom:28px;color:var(--mut)}.dark .note{color:#bbb8c2}
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.stage{display:block;text-decoration:none;background:var(--ink);color:#fff;border:4px solid var(--ink);box-shadow:6px 6px 0 rgba(24,23,28,.18)}
+.stage img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.stage div{padding:10px 12px 12px;font:700 20px/1.25 var(--px);display:flex;justify-content:space-between;gap:10px}
+.stage small{font:500 15px var(--px);color:var(--yel);white-space:nowrap}
+.stage.bonus{grid-column:1/-1;background:var(--yel);color:var(--ink);border-color:var(--yel)}.stage.bonus small{color:var(--ink)}
+.stage:hover,.stage:focus-visible{border-color:var(--yel);transform:translate(-2px,-2px)}
+@media(max-width:860px){.map{grid-template-columns:1fr 1fr;gap:14px}.stage div{font-size:16px;flex-direction:column;gap:2px}}
+.rights{margin:-12px 0 28px;border-left:4px solid var(--yel);padding-left:14px}.rights a{color:var(--yel);font-weight:700;text-underline-offset:4px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{font:500 16px var(--px);padding:7px 12px;border:2px solid currentColor}
+.chip[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:var(--ink)}
+.gal{display:flex;flex-wrap:wrap;gap:16px;--h:230px}
+.gal::after{content:"";flex-grow:999999}
+.art{flex:var(--r) 1 calc(var(--r)*var(--h));min-width:0;text-align:left;display:flex;flex-direction:column;justify-content:flex-start}
+.art[hidden]{display:none}
+.art img{width:100%;height:auto;background:#8883;outline:3px solid transparent}
+.art:hover img,.art:focus-visible img{outline-color:var(--yel)}
+.art span{font-size:13px;line-height:1.4;padding-top:6px;opacity:.75}
+.pages{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pages .art img{aspect-ratio:3/4;object-fit:cover;object-position:top;transition:object-position 6s linear}
+.pages .art:hover img,.pages .art:focus-visible img{object-position:bottom}
+@media(max-width:700px){.gal{--h:130px;gap:10px}.pages{grid-template-columns:1fr 1fr;gap:12px}.sec{padding:52px 0}}
+</style>
+<section class="sec" id="stages"><div class="wrap"><div class="head"><h2>Select a stage</h2></div>
+<p class="note">Six kinds of work. Pick one, or scroll to play them in order.</p><nav class="map" id="map" aria-label="Work categories"></nav></div></section>
+<div id="worlds"></div>
+
+<style>
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:56px}
+.quest{border-left:4px solid var(--ink);padding-left:24px;margin-top:26px}
+.q{position:relative;padding-bottom:30px}
+.q::before{content:"";position:absolute;left:-34px;top:4px;width:16px;height:16px;background:var(--yel);border:3px solid var(--ink)}
+.q time{display:inline-block;background:var(--ink);color:var(--yel);font:500 15px var(--px);padding:2px 10px}
+.q h3{font-size:23px;margin:8px 0 2px}.q em{color:var(--mut);font-style:normal;font-size:14px;display:block;margin-bottom:6px}
+.q ul{padding-left:18px}.q li::marker{color:#c99500}
+.inv h3{font-size:21px;margin:26px 0 12px}
+.slots{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.slot{aspect-ratio:1;background:var(--ink);border:3px solid var(--yel);display:grid;place-items:center;color:#fff;font:700 22px var(--px)}
+.slots+p{font-size:14px;color:var(--mut);margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}.tags li{background:#ffedb6;padding:3px 12px;font-size:14px}
+.over{text-align:center}
+.over h2{font-size:clamp(46px,9vw,96px);color:var(--yel)}
+.over p{margin:12px auto 26px;max-width:48ch;color:#d5d3da}
+.over .cta{justify-content:center}
+.lines{margin-top:30px;line-height:2;user-select:all}
+.lines a{color:var(--yel)}
+@media(max-width:820px){.two{grid-template-columns:1fr;gap:12px}}
+</style>
+<section class="sec" id="quest"><div class="wrap two"><div>
+<div class="head"><h2>Quest log</h2></div><div class="quest">
+<article class="q"><time>2021 – now</time><h3>HiveLab Vina</h3><em>Graphic Designer, game marketing</em><ul><li>Ad banners and key visuals for Korean game publishers</li><li>Most of Netmarble’s major titles</li><li>Brand assets for Naver and Snow</li></ul></article>
+<article class="q"><time>2019 – 2020</time><h3>DS Group</h3><em>Graphic Designer</em><ul><li>Print, billboards and marketing videos</li></ul></article>
+<article class="q"><time>2018 – 2019</time><h3>500 Bros Media</h3><em>Motion and video contributor</em><ul><li>Simple animation, visual effects and subtitles</li></ul></article>
+</div></div>
+<div class="inv"><div class="head"><h2>Inventory</h2></div>
+<h3>Software</h3><div class="slots"><div class="slot" title="Photoshop">Ps</div><div class="slot" title="Illustrator">Ai</div><div class="slot" title="After Effects">Ae</div><div class="slot" title="Premiere Pro">Pr</div><div class="slot" title="Blender">Bl</div></div><h3>AI tools</h3><ul class="tags"><li>Midjourney</li><li>Magnific</li><li>ChatGPT</li></ul>
+<h3>Education</h3><p><b>Hanoi Vocational College of High Technology</b><br>Graphic design, Australian program, 2016–2019</p><p><b>Hanoi University of Mining and Geology</b><br>Software engineering, 2013–2016</p>
+<h3>Languages</h3><p>Vietnamese (native), English (working)</p>
+</div></div></section>
+<section class="sec dark over" id="contact"><div class="wrap"><h2>Continue?</h2>
+<p>If your next campaign needs game art that gets the click, send me a message.</p>
+<div class="cta"><a class="btn" href="mailto:vinhbui110794@gmail.com">Email me</a><button class="btn alt" id="copy">Copy email</button><button class="btn alt" data-cv>View CV</button></div>
+<p class="lines">vinhbui110794@gmail.com<br>+84 36 361 4301<br>Hà Nội, Vietnam<br><a href="https://drive.google.com/drive/folders/1ay0x7fd-Y7PjXRU8CO3u_UwFypni2bOR" target="_blank" rel="noopener">Source files on Google Drive</a></p></div></section>
+<div class="ground" aria-hidden="true"></div>
+</main>
+
+<style>
+dialog{border:4px solid var(--yel);background:var(--ink);color:#fff;width:min(1200px,96vw);max-width:96vw;height:92vh;max-height:92vh;margin:auto;padding:0}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(10,10,14,.88)}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 14px;flex:none}
+.bar b{margin-right:auto;font:500 17px/1.3 var(--px)}
+.bar button,.bar a{font:700 17px var(--px);min-width:40px;padding:6px 10px;background:var(--ink2);text-decoration:none}
+.bar button:hover,.bar a:hover{background:var(--yel);color:var(--ink)}
+.view{flex:1;min-height:0;overflow:auto;display:flex;padding:0 14px 14px}
+.view img{margin:auto;max-height:100%;object-fit:contain;min-width:0;min-height:0}
+.view.tall img{max-height:none;margin:0 auto;height:max-content;width:min(100%,1100px)}
+</style>
+<dialog id="box" aria-label="Artwork viewer"><div class="bar"><b></b><button data-go="-1" aria-label="Previous">◀</button><button data-go="1" aria-label="Next">▶</button><button data-close aria-label="Close">✕</button></div><div class="view" tabindex="0"><img alt=""></div></dialog>
+<dialog id="cv" aria-label="Curriculum vitae"><div class="bar"><b>Curriculum vitae</b><button data-close aria-label="Close">✕</button></div><div class="view tall"><img alt="CV of Bùi Anh Vinh, one page" data-src="img/cv.webp"></div></dialog>
+<script>
+const W=[{"id": "game", "name": "Game marketing", "cover": 17, "dark": true, "note": "Ad creatives, key visual adaptations and event banners made at HiveLab Vina for Netmarble and other game publishers.", "tags": [["sk", "Seven Knights"], ["l2", "Lineage 2 Revolution"], ["mf", "Marvel Future Fight"], ["ad", "A3 & 7 Deadly Sins"], ["px", "Pixel heroes"], ["war", "War & shooter"], ["etc", "More titles"]], "items": [{"n": 17, "t": "KOF All Star × Seven Knights collab", "g": "sk", "w": 1200, "h": 628}, {"n": 24, "t": "Seven Knights 2: Espada arrives", "g": "sk", "w": 1200, "h": 628}, {"n": 1, "t": "Seven Knights 2: Legend+ hero Pine", "g": "sk", "w": 1200, "h": 628}, {"n": 8, "t": "Seven Knights 2: Nia arrives", "g": "sk", "w": 1200, "h": 628}, {"n": 28, "t": "Seven Knights 2: update teaser", "g": "sk", "w": 1200, "h": 628}, {"n": 14, "t": "Lineage 2 Revolution: new field boss", "g": "l2", "w": 1200, "h": 628}, {"n": 9, "t": "Lineage 2 Revolution: LR equipment", "g": "l2", "w": 1200, "h": 628}, {"n": 0, "t": "Lineage 2 Revolution: spring dice event", "g": "l2", "w": 1080, "h": 1080}, {"n": 16, "t": "Lineage 2 Revolution: New Year yut event", "g": "l2", "w": 1080, "h": 1080}, {"n": 19, "t": "Future Fight: Loki uniforms", "g": "mf", "w": 1200, "h": 628}, {"n": 25, "t": "Future Fight: new Captain America", "g": "mf", "w": 1200, "h": 628}, {"n": 26, "t": "Future Fight: Knull Tier-3", "g": "mf", "w": 1800, "h": 1013}, {"n": 27, "t": "Future Fight: summer event", "g": "mf", "w": 1200, "h": 628}, {"n": 23, "t": "7 Deadly Sins: Estarossa", "g": "ad", "w": 1800, "h": 1013}, {"n": 15, "t": "7 Deadly Sins: new hero duo", "g": "ad", "w": 1200, "h": 628}, {"n": 4, "t": "A3: Still Alive, 1st anniversary", "g": "ad", "w": 1080, "h": 1080}, {"n": 22, "t": "A3: Still Alive, 2nd anniversary", "g": "ad", "w": 1200, "h": 628}, {"n": 11, "t": "Family guardians", "g": "px", "w": 800, "h": 800}, {"n": 13, "t": "Steadfast warriors", "g": "px", "w": 800, "h": 800}, {"n": 18, "t": "Hidden masters", "g": "px", "w": 800, "h": 800}, {"n": 20, "t": "A magical time", "g": "px", "w": 800, "h": 800}, {"n": 3, "t": "CrossFire Warzone: 1st anniversary", "g": "war", "w": 1080, "h": 1080}, {"n": 12, "t": "Gunship Battle: tank", "g": "war", "w": 1200, "h": 1500}, {"n": 21, "t": "Gunship Battle: carrier", "g": "war", "w": 1200, "h": 1500}, {"n": 5, "t": "World of War Machines: ground", "g": "war", "w": 1200, "h": 1500}, {"n": 7, "t": "World of War Machines: air", "g": "war", "w": 1200, "h": 1500}, {"n": 10, "t": "Modoo Marble: 9th anniversary", "g": "etc", "w": 1200, "h": 628}, {"n": 6, "t": "Tower of Time event", "g": "etc", "w": 820, "h": 506}, {"n": 2, "t": "Update notice", "g": "etc", "w": 820, "h": 506}]}, {"id": "japan", "name": "Japan clients", "cover": 57, "note": "Banners and print posters for chemistry, safety goods and software, mostly in Japanese.", "items": [{"n": 57, "t": "Spirokite: perovskite solar cell material", "g": "", "w": 1275, "h": 1800}, {"n": 56, "t": "Resin monomer THPB poster", "g": "", "w": 1275, "h": 1800}, {"n": 58, "t": "Halogenation technology poster", "g": "", "w": 1275, "h": 1800}, {"n": 35, "t": "PhytoCompo-PP: nude jelly lip", "g": "", "w": 1800, "h": 947}, {"n": 33, "t": "Helmet sticker set banner", "g": "", "w": 1000, "h": 450}, {"n": 34, "t": "Logo color editing with AI", "g": "", "w": 1000, "h": 450}]}, {"id": "commercial", "name": "Brand banners", "cover": 60, "dark": true, "note": "Social and web banners for home appliance, health and beauty brands in Vietnam.", "items": [{"n": 60, "t": "Green Daddy: calcium for children", "g": "", "w": 1800, "h": 1200}, {"n": 61, "t": "Green Daddy: immunity tips", "g": "", "w": 1800, "h": 1200}, {"n": 65, "t": "Green Daddy: spring campaign", "g": "", "w": 1800, "h": 685}, {"n": 59, "t": "Vinapharma: anti-aging", "g": "", "w": 1800, "h": 1200}, {"n": 64, "t": "Vinapharma: celery juice", "g": "", "w": 1800, "h": 1200}, {"n": 63, "t": "Green Beauty: Tet gift", "g": "", "w": 1800, "h": 1800}, {"n": 62, "t": "Vinanutrifood: hair care", "g": "", "w": 1800, "h": 666}, {"n": 32, "t": "Ancan key visual", "g": "", "w": 1280, "h": 597}, {"n": 43, "t": "Fucoidan 3000 banner", "g": "", "w": 1280, "h": 597}, {"n": 37, "t": "Forza: double infrared hob", "g": "", "w": 1800, "h": 1211}, {"n": 38, "t": "Forza: FZ-268 Lux gas stove", "g": "", "w": 1800, "h": 1211}, {"n": 40, "t": "Forza: stainless steel 304", "g": "", "w": 1800, "h": 1211}, {"n": 41, "t": "Forza: kitchen match", "g": "", "w": 1800, "h": 1800}, {"n": 39, "t": "Forza recipe: braised pork belly", "g": "", "w": 1800, "h": 1800}, {"n": 42, "t": "Forza recipe: vegetarian ribs", "g": "", "w": 1800, "h": 1800}, {"n": 36, "t": "Shower fixtures social post", "g": "", "w": 1196, "h": 1800}]}, {"id": "brand", "name": "Branding & packaging", "cover": 47, "note": "Identity and launch materials for Mom's Chicken, and carton packaging for Milkil.", "items": [{"n": 45, "t": "Mom's Chicken: logo", "g": "", "w": 1200, "h": 1200}, {"n": 47, "t": "Mom's Chicken: round sign", "g": "", "w": 1800, "h": 1200}, {"n": 48, "t": "Mom's Chicken: light box", "g": "", "w": 1800, "h": 1200}, {"n": 46, "t": "Mom's Chicken: cup and card", "g": "", "w": 1800, "h": 1200}, {"n": 50, "t": "Mom's Chicken: opening poster", "g": "", "w": 1272, "h": 1800}, {"n": 44, "t": "Mom's Chicken: flyer", "g": "", "w": 1273, "h": 1800}, {"n": 49, "t": "Mom's Chicken: invitation", "g": "", "w": 1063, "h": 591}, {"n": 52, "t": "Milkil: carton mockup", "g": "", "w": 1800, "h": 1200}, {"n": 54, "t": "Milkil: in hand", "g": "", "w": 1800, "h": 1337}, {"n": 51, "t": "Milkil: front panel", "g": "", "w": 1478, "h": 844}, {"n": 53, "t": "Milkil: side panel", "g": "", "w": 1800, "h": 1028}]}, {"id": "three", "name": "3D lab", "cover": 31, "dark": true, "note": "Modelling, lighting and product rendering.", "items": [{"n": 31, "t": "Winter corner shop", "g": "", "w": 694, "h": 622}, {"n": 30, "t": "Little astronaut", "g": "", "w": 1080, "h": 1080}, {"n": 29, "t": "Lip tint product render", "g": "", "w": 800, "h": 800}]}, {"id": "web", "name": "Web design", "cover": 70, "web": true, "note": "Long-page layouts for Japanese websites. Open a preview to read the whole page.", "items": [{"n": 70, "t": "Children’s school: home", "g": "", "w": 1280, "h": 4195}, {"n": 71, "t": "Steel works: top page", "g": "", "w": 1280, "h": 6809}, {"n": 66, "t": "Steel works: business", "g": "", "w": 1280, "h": 5873}, {"n": 67, "t": "Steel works: company", "g": "", "w": 1280, "h": 5659}, {"n": 68, "t": "Steel works: recruiting", "g": "", "w": 1280, "h": 3690}, {"n": 69, "t": "Steel works: project gallery", "g": "", "w": 1280, "h": 3056}]}],PDF="Bui_Anh_Vinh_CV.pdf",OWN=new Set([0, 1, 2, 3, 4, 6, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 37, 38, 40, 41, 42, 43, 47, 48, 49, 51, 52, 53, 54, 59, 62, 65]);
+const th=n=>`${OWN.has(n)?'img':'t'}/${n}.webp`;
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const el=(t,p,props)=>{const e=Object.assign(document.createElement(t),props||{});p&&p.append(e);return e};
+const box=$('#box'),bimg=$('img',box);let list=[],at=0,web=false;
+function show(i){at=(i+list.length)%list.length;const a=list[at];bimg.src=`img/${a.n}.webp`;bimg.alt=a.t;$('b',box).textContent=`${a.t} (${at+1}/${list.length})`;$('.view',box).classList.toggle('tall',web);$('.view',box).scrollTop=0}
+W.forEach((w,wi)=>{
+  const s=el('a',$('#map'),{className:'stage',href:'#'+w.id});
+  el('img',s,{src:th(w.cover),alt:''});
+  const d=el('div',s);el('span',d,{textContent:`${wi+1}. ${w.name}`});el('small',d,{textContent:`${w.items.length} works`});
+  const sec=el('section',$('#worlds'),{className:'sec'+(w.dark?' dark':''),id:w.id}),c=el('div',sec,{className:'wrap'});
+  el('h2',el('div',c,{className:'head'}),{textContent:`Stage ${wi+1}: ${w.name}`});
+  el('p',c,{className:'note',textContent:w.note});
+  let chips;
+  if(w.id==='game'){const r=el('div',c,{className:'rights'});el('p',r,{textContent:'Due to copyright restrictions, game logos and publisher branding are blacked out.'});
+    el('a',r,{href:'https://drive.google.com/drive/folders/1ay0x7fd-Y7PjXRU8CO3u_UwFypni2bOR',target:'_blank',rel:'noopener',textContent:'Source files on Google Drive'})}
+  if(w.tags)chips=el('div',c,{className:'chips'});
+  const g=el('div',c,{className:w.web?'pages':'gal'});
+  const btns=w.items.map(a=>{
+    const b=el('button',g,{className:'art',type:'button'});b.style.setProperty('--r',a.w/a.h);
+    el('img',b,{src:th(a.n),alt:a.t,loading:'lazy',width:a.w,height:a.h});el('span',b,{textContent:a.t});
+    b.onclick=()=>{list=w.items.filter((_,i)=>!btns[i].hidden);web=!!w.web;show(list.indexOf(a));box.showModal()};
+    return b});
+  if(chips)[['','All'],...w.tags].forEach(([k,n])=>{
+    const c=el('button',chips,{className:'chip',type:'button',textContent:n});c.setAttribute('aria-pressed',!k);
+    c.onclick=()=>{$$('.chip',chips).forEach(x=>x.setAttribute('aria-pressed',x===c));w.items.forEach((a,i)=>btns[i].hidden=!!k&&a.g!==k)}});
+});
+$$('[data-go]').forEach(b=>b.onclick=()=>show(at+ +b.dataset.go));
+$$('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+$$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
+let x0=null;bimg.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+bimg.addEventListener('touchend',e=>{if(x0===null||web)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(at+(d<0?1:-1));x0=null});
+const cv=$('#cv');
+if(PDF)$('.bar b',cv).after(Object.assign(document.createElement('a'),{href:PDF,target:'_blank',textContent:'Download PDF'}));
+$$('[data-cv]').forEach(b=>b.onclick=()=>{const i=$('img',cv);i.src=i.dataset.src;cv.showModal()});
+$('#copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('vinhbui110794@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address below'}};
+/* running pixel hero on the XP bar */
+const sc=$('.xp canvas'),cx=sc.getContext('2d'),bar=$('.xp i');
+const F=[['..kkkk..','..kfff..','..ffff..','.kyyyk..','.fkyykf.','..kkkk..','..k..k..','.kk..kk.'],['..kkkk..','..kfff..','..ffff..','..yyyk..','..fyyf..','..kkkk..','...kk...','...kkk..']];
+const C={k:'#4b4956',f:'#f0b98d',y:'#ffc21e'};
+function draw(f){cx.clearRect(0,0,8,8);F[f].forEach((r,y)=>[...r].forEach((c,x)=>{if(C[c]){cx.fillStyle=C[c];cx.fillRect(x,y,1,1)}}))}
+function scroll(){const m=document.documentElement.scrollHeight-innerHeight,p=m>0?Math.min(1,scrollY/m):0;bar.style.width=p*100+'%';sc.style.opacity=p>.01?1:0;sc.style.left=`calc(${p*100}% - ${p*24}px)`;draw(Math.floor(scrollY/40)%2)}
+addEventListener('scroll',scroll,{passive:true});draw(0);
+/* portrait resolves from pixels once */
+const ph=$('.photo img');
+function reveal(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=el('canvas',$('.photo')),g=c.getContext('2d'),steps=[10,16,26,42,70,120];let i=0;
+ (function n(){if(i>=steps.length){c.remove();return}c.width=steps[i];c.height=Math.round(steps[i]*337/310);g.drawImage(ph,0,0,c.width,c.height);i++;setTimeout(n,170)})()}
+ph.complete?reveal():ph.onload=reveal;
+</script>
+<style>
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.lab-g{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:22px;align-items:start}
+.screen{position:relative;aspect-ratio:16/9;width:100%;background:#0c0c10;border:4px solid var(--ink);display:block;padding:0;overflow:hidden}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.screen img[hidden]{display:none}
+#lab ol{list-style:none;display:flex;flex-direction:column;gap:6px}
+.st{display:flex;gap:10px;width:100%;text-align:left;padding:7px 10px;border:2px solid #d9d5c9;font:500 17px/1.25 var(--px)}
+.st b{color:#a87b00}
+.st[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.st[aria-pressed=true] b{color:var(--yel)}
+.lab-note{margin-top:12px;min-height:4.8em;border-left:4px solid var(--yel);padding-left:14px;font-size:15px}
+@media(max-width:860px){.lab-g{grid-template-columns:1fr;gap:14px}#lab ol{flex-direction:row;flex-wrap:wrap}#lab ol li{flex:none}.st{width:auto;font-size:16px}.st span{display:none}.st[aria-pressed=true] span{display:inline}}
+</style>
+<section class="sec" id="lab"><div class="wrap"><div class="head"><h2>Bonus stage: AI banner workflow</h2></div>
+<p class="note">One launch banner, from references to final file. I direct the AI with references and written rules, check its output against the character designs, then assemble the result in layers.</p>
+<div class="tabs"></div>
+<div class="lab-g"><button type="button" class="screen" aria-label="Open full size"></button><div><ol></ol><p class="lab-note" aria-live="polite"></p></div></div></div></section>
+<script>
+(()=>{
+const T=[
+ {name:'AI workflow',steps:[
+  ['w1','Direct with references','A reference sets the pose and layout, character art sets each identity, and the prompt states what may change and what must stay.'],
+  ['w2','Generate the key art','The first full composition: check pose, depth and colour balance before spending time on detail.'],
+  ['w3','Match the details','Close-up crops of costume and face go back into the model, so the hero matches the original design.'],
+  ['w4','Build the headline','An assistant writes several typography prompts, the generator renders each, and I pick and refine one.'],
+  ['w5','Scale the CTA buttons','Shape, texture and copy inputs feed one master prompt that returns a set of button options.']]},
+ {name:'Build the banner',steps:[
+  ['s1','Background','A red and blue storm sky splits the frame into two sides.'],
+  ['s2','Main hero','The lead character goes in first, with the reaching hand closest to the viewer.'],
+  ['s3','Supporting cast','Two allies and a silhouette add depth, tied together by a blue energy sweep.'],
+  ['s4','Light and effects','Stronger glow and streaks lead the eye to the hero.'],
+  ['s5','Colour and contrast','Darker edges and a unified grade keep the centre readable.'],
+  ['s6','Final banner','Headline, call to action and legal line are placed for the ad. Logos are blacked out here.']]},
+ {name:'Layers',layers:[['bg','Sky'],['dark','Silhouette'],['knight','Winged knight'],['red','Swordswoman'],['teo','Main hero'],['fx','Energy']]}
+];
+const sec=$('#lab'),screen=$('.screen',sec),ol=$('ol',sec),note=$('.lab-note',sec);let tab,at;
+const full=(n,t)=>({n:'p-'+n,t});
+function pick(i){at=i;$$('.st',ol).forEach((b,k)=>b.setAttribute('aria-pressed',k===i));const s=tab.steps[i];screen.replaceChildren();el('img',screen,{src:`img/p-${s[0]}.webp`,alt:s[1]});note.textContent=s[2]}
+function open(t){tab=t;$$('.chip',sec).forEach(c=>c.setAttribute('aria-pressed',c.textContent===t.name));ol.replaceChildren();screen.replaceChildren();
+ if(t.steps){t.steps.forEach((s,i)=>{const b=el('button',el('li',ol),{type:'button',className:'st'});el('b',b,{textContent:i+1});el('span',b,{textContent:s[1]});b.onclick=()=>pick(i)});pick(0)}
+ else{note.textContent='Each element is kept as its own layer, so it can be moved or swapped for other sizes. Switch layers off to see how the banner is built.';
+  t.layers.forEach(([k,n],i)=>{const im=el('img',screen,{src:`img/p-a-${k}.webp`,alt:n});const b=el('button',el('li',ol),{type:'button',className:'st'});el('b',b,{textContent:i+1});el('span',b,{textContent:n});b.setAttribute('aria-pressed',true);
+   b.onclick=()=>{im.hidden=!im.hidden;b.setAttribute('aria-pressed',!im.hidden)}})}}
+T.forEach(t=>{const c=el('button',$('.tabs',sec),{type:'button',className:'chip',textContent:t.name});c.onclick=()=>open(t)});
+screen.onclick=()=>{if(!tab.steps)return;list=tab.steps.map(s=>full(s[0],s[1]));web=false;show(at);box.showModal()};
+$('#game').after(sec);
+/* load images only when the section is near */
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){open(T[0]);o.disconnect()}},{rootMargin:'600px'}).observe(sec);
+const tile=el('a',$('#map'),{className:'stage bonus',href:'#lab'});el('div',tile,{innerHTML:'<span>Bonus stage: AI banner workflow</span><small>See how I work</small>'});
+})();
+</script>
+</body></html>
