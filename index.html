@@ -9,6 +9,10 @@
 @font-face{font-family:'Lato';font-weight:700;font-display:swap;src:url(f/lato-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Jersey';font-weight:400 700;font-display:swap;size-adjust:118%;src:url(f/jersey-10-latin-400-normal.woff2) format('woff2')}
 :root{--ink:#18171c;--ink2:#242329;--yel:#ffc21e;--paper:#f6f4ee;--mut:#66636d;--px:'Jersey',Impact,sans-serif}
+@font-face{font-family:BVP;font-weight:400;font-display:swap;src:url(f/be-vietnam-pro-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:BVP;font-weight:400;font-display:swap;src:url(f/be-vietnam-pro-vietnamese-400-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}@font-face{font-family:BVP;font-weight:700;font-display:swap;src:url(f/be-vietnam-pro-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:BVP;font-weight:700;font-display:swap;src:url(f/be-vietnam-pro-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}@font-face{font-family:HandjetVi;font-weight:400 700;font-display:swap;size-adjust:112%;src:url(f/handjet-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:HandjetVi;font-weight:400 700;font-display:swap;size-adjust:112%;src:url(f/handjet-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+html[lang=vi]{--px:'HandjetVi','Jersey',Impact,sans-serif}
+html[lang=vi] .hero h1,html[lang=vi] .hud .me{font-family:'Jersey',Impact,sans-serif}
+html[lang=vi] body{font-family:'BVP',system-ui,sans-serif;font-size:15.5px;line-height:1.62}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:66px}
 body{background:var(--paper);color:var(--ink);font:400 16px/1.6 Lato,system-ui,sans-serif}
@@ -29,12 +33,17 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 .hud{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff}
 .hud .wrap{display:flex;align-items:center;gap:22px;height:56px}
 .hud .me{font:700 20px var(--px);color:var(--yel);text-decoration:none;margin-right:auto;white-space:nowrap}
+.lang{display:flex;border:2px solid var(--yel);flex:none}
+.lang button{font:700 16px/1 'Jersey',Impact,sans-serif;padding:7px 11px;background:var(--ink2);color:#fff}
+.lang button+button{border-left:2px solid var(--yel)}
+.lang button[aria-pressed=true]{background:var(--yel);color:var(--ink)}
+.lang button:not([aria-pressed=true]):hover{color:var(--yel)}
 .hud nav{display:flex;gap:20px}.hud nav a{text-decoration:none;font:500 17px var(--px)}.hud nav a:hover{color:var(--yel)}
 .hud .btn{font-size:16px;padding:9px 14px;box-shadow:0 3px 0 #a87b00}
 .xp{height:5px;background:var(--ink2);position:relative}
 .xp i{position:absolute;inset:0 auto 0 0;background:var(--yel);width:0}
 .xp canvas{position:absolute;bottom:0;left:0;width:24px;height:24px;image-rendering:pixelated;pointer-events:none;opacity:0}
-@media(max-width:640px){.hud nav{display:none}}
+@media(max-width:640px){.hud nav{display:none}.hud .wrap{gap:12px}.hud .me{font-size:18px}}
 .hero{position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;top:-40px;right:-150px;width:460px;height:280px;transform:rotate(45deg);background:linear-gradient(var(--yel) 0 80px,transparent 80px 108px,var(--ink2) 108px 160px,transparent 160px)}
 .hero .wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:76px;position:relative;z-index:1}
@@ -52,20 +61,21 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:44px}.photo{width:min(240px,70%)}.stats .wrap{grid-template-columns:1fr}}
 </style>
 <header class="hud"><div class="wrap"><a class="me" href="#top">BÙI ANH VINH</a>
-<nav><a href="#stages">Stages</a><a href="#lab">AI workflow</a><a href="#quest">Quest log</a><a href="#contact">Contact</a></nav>
-<button class="btn" data-cv>View CV</button></div><div class="xp" aria-hidden="true"><i></i><canvas width="8" height="8"></canvas></div></header>
+<nav><a href="#stages" data-t="n.stages">Stages</a><a href="#lab" data-t="n.lab">AI workflow</a><a href="#quest" data-t="n.quest">Quest log</a><a href="#contact" data-t="n.contact">Contact</a></nav>
+<div class="lang" role="group" aria-label="Language" data-ta="aria-label:lang"><button type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="vi" aria-label="Tiếng Việt" aria-pressed="false">VI</button></div>
+<button class="btn" data-cv data-t="cv">View CV</button></div><div class="xp" aria-hidden="true"><i></i><canvas width="8" height="8"></canvas></div></header>
 <main id="top">
 <section class="hero dark"><div class="wrap">
-<div class="photo"><img src="img/me.jpg" alt="Portrait of Bùi Anh Vinh"></div>
+<div class="photo"><img src="img/me.jpg" alt="Portrait of Bùi Anh Vinh" data-ta="alt:photo"></div>
 <div><h1>BÙI ANH VINH</h1><div class="role">Game Marketing Graphic Designer</div>
-<p>Game ads in static, motion and 3D, from idea to final asset, fast.</p>
-<div class="cta"><a class="btn" href="#stages">▶ Press start</a><a class="btn alt" href="#contact">Hire me</a></div></div>
+<p data-t="hero.p">Game ads in static, motion and 3D, from idea to final asset, fast.</p>
+<div class="cta"><a class="btn" href="#stages" data-t="hero.start">▶ Press start</a><a class="btn alt" href="#contact" data-t="hero.hire">Hire me</a></div></div>
 </div></section>
 <div class="ground" aria-hidden="true"></div>
 <div class="stats"><div class="wrap">
-<div><b>7+ years</b><span>in graphic and motion design</span></div>
-<div><b>Since 2021</b><span>game marketing at HiveLab Vina</span></div>
-<div><b>Senior</b><span>promotion nominee, 2026</span></div>
+<div><b data-t="st1b">7+ years</b><span data-t="st1">in graphic and motion design</span></div>
+<div><b data-t="st2b">Since 2021</b><span data-t="st2">game marketing at HiveLab Vina</span></div>
+<div><b>Senior</b><span data-t="st3">promotion nominee, 2026</span></div>
 </div></div>
 
 <style>
@@ -102,8 +112,8 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 .pages .art:hover img,.pages .art:focus-visible img{object-position:bottom}
 @media(max-width:700px){.gal{--h:130px;gap:10px}.pages{grid-template-columns:1fr 1fr;gap:12px}.sec{padding:52px 0}}
 </style>
-<section class="sec" id="stages"><div class="wrap"><div class="head"><h2>Select a stage</h2></div>
-<p class="note">Five kinds of work. Pick one, or scroll to play them in order.</p><nav class="map" id="map" aria-label="Work categories"></nav></div></section>
+<section class="sec" id="stages"><div class="wrap"><div class="head"><h2 data-t="sel.h">Select a stage</h2></div>
+<p class="note" data-t="sel.p">Five kinds of work. Pick one, or scroll to play them in order.</p><nav class="map" id="map" aria-label="Work categories"></nav></div></section>
 <div id="worlds"></div>
 
 <style>
@@ -128,20 +138,20 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 @media(max-width:820px){.two{grid-template-columns:1fr;gap:12px}}
 </style>
 <section class="sec" id="quest"><div class="wrap two"><div>
-<div class="head"><h2>Quest log</h2></div><div class="quest">
-<article class="q"><time>2021 – now</time><h3>HiveLab Vina</h3><em>Graphic Designer, game marketing</em><ul><li>Ad banners and key visuals for Korean clients</li><li>Game titles for domestic and global releases</li><li>Brand assets within client guidelines</li></ul></article>
-<article class="q"><time>2019 – 2020</time><h3>DS Group</h3><em>Graphic Designer</em><ul><li>Print, billboards and marketing videos</li></ul></article>
-<article class="q"><time>2018 – 2019</time><h3>500 Bros Media</h3><em>Motion and video contributor</em><ul><li>Simple animation, visual effects and subtitles</li></ul></article>
+<div class="head"><h2 data-t="q.h">Quest log</h2></div><div class="quest">
+<article class="q"><time data-t="q.t1">2021 – now</time><h3>HiveLab Vina</h3><em>Graphic Designer, game marketing</em><ul><li data-t="q.1a">Ad banners and key visuals for Korean clients</li><li data-t="q.1b">Game titles for domestic and global releases</li><li data-t="q.1c">Brand assets within client guidelines</li></ul></article>
+<article class="q"><time>2019 – 2020</time><h3>DS Group</h3><em>Graphic Designer</em><ul><li data-t="q.2a">Print, billboards and marketing videos</li></ul></article>
+<article class="q"><time>2018 – 2019</time><h3>500 Bros Media</h3><em data-t="q.3r">Motion and video contributor</em><ul><li data-t="q.3a">Simple animation, visual effects and subtitles</li></ul></article>
 </div></div>
-<div class="inv"><div class="head"><h2>Inventory</h2></div>
-<h3>Software</h3><div class="slots"><div class="slot" title="Photoshop">Ps</div><div class="slot" title="Illustrator">Ai</div><div class="slot" title="After Effects">Ae</div><div class="slot" title="Premiere Pro">Pr</div><div class="slot" title="Blender">Bl</div></div><h3>AI tools</h3><ul class="tags"><li>Midjourney</li><li>Magnific</li><li>ChatGPT</li></ul>
-<h3>Education</h3><p><b>Hanoi Vocational College of High Technology</b><br>Graphic design, Australian program, 2016–2019</p><p><b>Hanoi University of Mining and Geology</b><br>Software engineering, 2013–2016</p>
-<h3>Languages</h3><p>Vietnamese (native), English (working)</p>
+<div class="inv"><div class="head"><h2 data-t="inv.h">Inventory</h2></div>
+<h3 data-t="inv.sw">Software</h3><div class="slots"><div class="slot" title="Photoshop">Ps</div><div class="slot" title="Illustrator">Ai</div><div class="slot" title="After Effects">Ae</div><div class="slot" title="Premiere Pro">Pr</div><div class="slot" title="Blender">Bl</div></div><h3 data-t="inv.ai">AI tools</h3><ul class="tags"><li>Midjourney</li><li>Magnific</li><li>ChatGPT</li></ul>
+<h3 data-t="inv.ed">Education</h3><p data-t="ed1"><b>Hanoi Vocational College of High Technology</b><br>Graphic design, Australian program, 2016–2019</p><p data-t="ed2"><b>Hanoi University of Mining and Geology</b><br>Software engineering, 2013–2016</p>
+<h3 data-t="inv.lg">Languages</h3><p data-t="lg">Vietnamese (native), English (working)</p>
 </div></div></section>
-<section class="sec dark over" id="contact"><div class="wrap"><h2>Continue?</h2>
-<p>If your next campaign needs game art that gets the click, send me a message.</p>
-<div class="cta"><a class="btn" href="mailto:vinhbui110794@gmail.com">Email me</a><button class="btn alt" id="copy">Copy email</button><button class="btn alt" data-cv>View CV</button></div>
-<p class="lines">vinhbui110794@gmail.com<br>+84 36 361 4301<br>Hà Nội, Vietnam</p></div></section>
+<section class="sec dark over" id="contact"><div class="wrap"><h2 data-t="c.h">Continue?</h2>
+<p data-t="c.p">If your next campaign needs game art that gets the click, send me a message.</p>
+<div class="cta"><a class="btn" href="mailto:vinhbui110794@gmail.com" data-t="c.mail">Email me</a><button class="btn alt" id="copy" data-t="c.copy">Copy email</button><button class="btn alt" data-cv data-t="cv">View CV</button></div>
+<p class="lines" data-t="c.lines">vinhbui110794@gmail.com<br>+84 36 361 4301<br>Hà Nội, Vietnam</p></div></section>
 <div class="ground" aria-hidden="true"></div>
 </main>
 
@@ -157,45 +167,99 @@ dialog::backdrop{background:rgba(10,10,14,.88)}
 .view img{margin:auto;max-height:100%;object-fit:contain;min-width:0;min-height:0}
 .view.tall img{max-height:none;margin:0 auto;height:max-content;width:min(100%,1100px)}
 </style>
-<dialog id="box" aria-label="Artwork viewer"><div class="bar"><b></b><button data-go="-1" aria-label="Previous">◀</button><button data-go="1" aria-label="Next">▶</button><button data-close aria-label="Close">✕</button></div><div class="view" tabindex="0"><img alt=""></div></dialog>
-<dialog id="cv" aria-label="Curriculum vitae"><div class="bar"><b>Curriculum vitae</b><button data-close aria-label="Close">✕</button></div><div class="view tall"><img alt="CV of Bùi Anh Vinh, one page" data-src="img/cv.webp"></div></dialog>
+<dialog id="box" aria-label="Artwork viewer" data-ta="aria-label:viewer"><div class="bar"><b></b><button data-go="-1" aria-label="Previous" data-ta="aria-label:prev">◀</button><button data-go="1" aria-label="Next" data-ta="aria-label:next">▶</button><button data-close aria-label="Close" data-ta="aria-label:close">✕</button></div><div class="view" tabindex="0"><img alt=""></div></dialog>
+<dialog id="cv" aria-label="Curriculum vitae" data-ta="aria-label:cvd"><div class="bar"><b data-t="cv.title">Curriculum vitae</b><button data-close aria-label="Close" data-ta="aria-label:close">✕</button></div><div class="view tall"><img alt="CV of Bùi Anh Vinh, one page" data-src="img/cv.webp"></div></dialog>
 <script>
 const W=[{"id": "japan", "name": "Japan clients", "cover": 57, "note": "Banners and print posters for chemistry, safety goods and software, mostly in Japanese.", "items": [{"n": 57, "t": "Spirokite: perovskite solar cell material", "g": "", "w": 1275, "h": 1800}, {"n": 56, "t": "Resin monomer THPB poster", "g": "", "w": 1275, "h": 1800}, {"n": 58, "t": "Halogenation technology poster", "g": "", "w": 1275, "h": 1800}, {"n": 35, "t": "PhytoCompo-PP: nude jelly lip", "g": "", "w": 1800, "h": 947}, {"n": 33, "t": "Helmet sticker set banner", "g": "", "w": 1000, "h": 450}, {"n": 34, "t": "Logo color editing with AI", "g": "", "w": 1000, "h": 450}]}, {"id": "commercial", "name": "Brand banners", "cover": 60, "dark": true, "note": "Social and web banners for home appliance, health and beauty brands in Vietnam.", "items": [{"n": 60, "t": "Green Daddy: calcium for children", "g": "", "w": 1800, "h": 1200}, {"n": 61, "t": "Green Daddy: immunity tips", "g": "", "w": 1800, "h": 1200}, {"n": 65, "t": "Green Daddy: spring campaign", "g": "", "w": 1800, "h": 685}, {"n": 59, "t": "Vinapharma: anti-aging", "g": "", "w": 1800, "h": 1200}, {"n": 64, "t": "Vinapharma: celery juice", "g": "", "w": 1800, "h": 1200}, {"n": 63, "t": "Green Beauty: Tet gift", "g": "", "w": 1800, "h": 1800}, {"n": 62, "t": "Vinanutrifood: hair care", "g": "", "w": 1800, "h": 666}, {"n": 32, "t": "Ancan key visual", "g": "", "w": 1280, "h": 597}, {"n": 43, "t": "Fucoidan 3000 banner", "g": "", "w": 1280, "h": 597}, {"n": 37, "t": "Forza: double infrared hob", "g": "", "w": 1800, "h": 1211}, {"n": 38, "t": "Forza: FZ-268 Lux gas stove", "g": "", "w": 1800, "h": 1211}, {"n": 40, "t": "Forza: stainless steel 304", "g": "", "w": 1800, "h": 1211}, {"n": 41, "t": "Forza: kitchen match", "g": "", "w": 1800, "h": 1800}, {"n": 39, "t": "Forza recipe: braised pork belly", "g": "", "w": 1800, "h": 1800}, {"n": 42, "t": "Forza recipe: vegetarian ribs", "g": "", "w": 1800, "h": 1800}, {"n": 36, "t": "Shower fixtures social post", "g": "", "w": 1196, "h": 1800}]}, {"id": "brand", "name": "Branding & packaging", "cover": 47, "note": "Identity and launch materials for Mom's Chicken, and carton packaging for Milkil.", "items": [{"n": 45, "t": "Mom's Chicken: logo", "g": "", "w": 1200, "h": 1200}, {"n": 47, "t": "Mom's Chicken: round sign", "g": "", "w": 1800, "h": 1200}, {"n": 48, "t": "Mom's Chicken: light box", "g": "", "w": 1800, "h": 1200}, {"n": 46, "t": "Mom's Chicken: cup and card", "g": "", "w": 1800, "h": 1200}, {"n": 50, "t": "Mom's Chicken: opening poster", "g": "", "w": 1272, "h": 1800}, {"n": 44, "t": "Mom's Chicken: flyer", "g": "", "w": 1273, "h": 1800}, {"n": 49, "t": "Mom's Chicken: invitation", "g": "", "w": 1063, "h": 591}, {"n": 52, "t": "Milkil: carton mockup", "g": "", "w": 1800, "h": 1200}, {"n": 54, "t": "Milkil: in hand", "g": "", "w": 1800, "h": 1337}, {"n": 51, "t": "Milkil: front panel", "g": "", "w": 1478, "h": 844}, {"n": 53, "t": "Milkil: side panel", "g": "", "w": 1800, "h": 1028}]}, {"id": "three", "name": "3D lab", "cover": 31, "dark": true, "note": "Modelling, lighting and product rendering.", "items": [{"n": 31, "t": "Winter corner shop", "g": "", "w": 694, "h": 622}, {"n": 30, "t": "Little astronaut", "g": "", "w": 1080, "h": 1080}, {"n": 29, "t": "Lip tint product render", "g": "", "w": 800, "h": 800}]}, {"id": "web", "name": "Web design", "cover": 70, "web": true, "note": "Long-page layouts for Japanese websites. Open a preview to read the whole page.", "items": [{"n": 70, "t": "Children’s school: home", "g": "", "w": 1280, "h": 4195}, {"n": 71, "t": "Steel works: top page", "g": "", "w": 1280, "h": 6809}, {"n": 66, "t": "Steel works: business", "g": "", "w": 1280, "h": 5873}, {"n": 67, "t": "Steel works: company", "g": "", "w": 1280, "h": 5659}, {"n": 68, "t": "Steel works: recruiting", "g": "", "w": 1280, "h": 3690}, {"n": 69, "t": "Steel works: project gallery", "g": "", "w": 1280, "h": 3056}]}],PDF="Bui_Anh_Vinh_CV.pdf",OWN=new Set([0, 1, 2, 3, 4, 6, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 37, 38, 40, 41, 42, 43, 47, 48, 49, 51, 52, 53, 54, 59, 62, 65]);
 const th=n=>`${OWN.has(n)?'img':'t'}/${n}.webp`;
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const el=(t,p,props)=>{const e=Object.assign(document.createElement(t),props||{});p&&p.append(e);return e};
 const box=$('#box'),bimg=$('img',box);let list=[],at=0,web=false;
-function show(i){at=(i+list.length)%list.length;const a=list[at];bimg.src=`img/${a.n}.webp`;bimg.alt=a.t;$('b',box).textContent=`${a.t} (${at+1}/${list.length})`;$('.view',box).classList.toggle('tall',web);$('.view',box).scrollTop=0}
+let LANG='en';
+const VS={
+"n.stages":"Màn chơi","n.lab":"Quy trình AI","n.quest":"Nhiệm vụ","n.contact":"Liên hệ","cv":"Xem CV",
+"hero.p":"Quảng cáo game dạng tĩnh, motion và 3D, từ ý tưởng đến sản phẩm cuối, nhanh gọn.","hero.start":"▶ Bắt đầu","hero.hire":"Liên hệ ngay",
+"st1b":"7+ năm","st1":"thiết kế đồ họa và motion","st2b":"Từ 2021","st2":"game marketing tại HiveLab Vina","st3":"đề cử thăng chức, 2026",
+"sel.h":"Chọn màn chơi","sel.p":"Năm nhóm công việc. Chọn một nhóm, hoặc cuộn xuống để xem lần lượt.",
+"q.h":"Nhật ký nhiệm vụ","q.t1":"2021 – nay","q.1a":"Banner quảng cáo và key visual cho khách hàng Hàn Quốc","q.1b":"Các tựa game phát hành trong nước và toàn cầu","q.1c":"Tài nguyên thương hiệu theo đúng guideline của khách hàng",
+"q.2a":"In ấn, billboard và video marketing","q.3r":"Cộng tác viên motion và video","q.3a":"Hoạt ảnh đơn giản, hiệu ứng hình ảnh và phụ đề",
+"inv.h":"Hành trang","inv.sw":"Phần mềm","inv.ai":"Công cụ AI","inv.ed":"Học vấn","inv.lg":"Ngôn ngữ",
+"ed1":"<b>Cao đẳng nghề Công nghệ cao Hà Nội</b><br>Thiết kế đồ họa, chương trình của Úc, 2016–2019","ed2":"<b>Đại học Mỏ - Địa chất Hà Nội</b><br>Công nghệ phần mềm, 2013–2016","lg":"Tiếng Việt (bản ngữ), Tiếng Anh (giao tiếp công việc)",
+"c.h":"Chơi tiếp?","c.p":"Nếu chiến dịch tiếp theo của bạn cần hình ảnh game thu hút lượt nhấp, hãy nhắn cho tôi.","c.mail":"Gửi email","c.copy":"Sao chép email","c.lines":"vinhbui110794@gmail.com<br>+84 36 361 4301<br>Hà Nội, Việt Nam",
+"cv.title":"CV của Bùi Anh Vinh",
+"lab.h":"Màn thưởng: quy trình làm banner bằng AI",
+"lab.p":"Dự án thực hành cá nhân: một banner ra mắt game, từ tư liệu tham khảo đến file cuối, làm bằng công cụ AI. Tôi định hướng AI bằng tài liệu tham khảo và quy tắc viết sẵn, đối chiếu kết quả với thiết kế nhân vật, rồi ghép thành phẩm theo từng layer.",
+"lab.src":"Hình ảnh nhân vật tham khảo lấy từ <a href=\"https://negi-lab.com/gamewiki/SevenKnightsReBirth/index.html\" target=\"_blank\" rel=\"noopener\">wiki Seven Knights Re:BIRTH trên negi-lab.com</a>. Các nhân vật thuộc về chủ sở hữu của chúng. Đây không phải sản phẩm chính thức hay thương mại."
+},VA={"lang":"Ngôn ngữ","photo":"Chân dung Bùi Anh Vinh","viewer":"Xem tác phẩm","prev":"Trước","next":"Sau","close":"Đóng","cvd":"CV","full":"Mở kích thước đầy đủ"},VX={
+"Japan clients":"Khách hàng Nhật Bản","Brand banners":"Banner thương hiệu","Branding & packaging":"Nhận diện & bao bì","3D lab":"Phòng 3D","Web design":"Thiết kế web",
+"Banners and print posters for chemistry, safety goods and software, mostly in Japanese.":"Banner và poster in cho ngành hóa chất, đồ bảo hộ và phần mềm, phần lớn bằng tiếng Nhật.",
+"Social and web banners for home appliance, health and beauty brands in Vietnam.":"Banner mạng xã hội và web cho các thương hiệu gia dụng, sức khỏe và làm đẹp tại Việt Nam.",
+"Identity and launch materials for Mom's Chicken, and carton packaging for Milkil.":"Bộ nhận diện và ấn phẩm khai trương cho Mom's Chicken, cùng bao bì hộp giấy cho Milkil.",
+"Modelling, lighting and product rendering.":"Dựng mô hình, ánh sáng và render sản phẩm.",
+"Long-page layouts for Japanese websites. Open a preview to read the whole page.":"Bố cục trang dài cho các website Nhật Bản. Mở bản xem trước để đọc toàn bộ trang.",
+"Spirokite: perovskite solar cell material":"Spirokite: vật liệu pin mặt trời perovskite","Resin monomer THPB poster":"Poster monomer nhựa THPB","Halogenation technology poster":"Poster công nghệ halogen hóa","PhytoCompo-PP: nude jelly lip":"PhytoCompo-PP: son thạch màu nude","Helmet sticker set banner":"Banner bộ sticker mũ bảo hộ","Logo color editing with AI":"Chỉnh màu logo bằng AI",
+"Green Daddy: calcium for children":"Green Daddy: canxi cho trẻ","Green Daddy: immunity tips":"Green Daddy: mẹo tăng đề kháng","Green Daddy: spring campaign":"Green Daddy: chiến dịch mùa xuân","Vinapharma: anti-aging":"Vinapharma: chống lão hóa","Vinapharma: celery juice":"Vinapharma: nước ép cần tây","Green Beauty: Tet gift":"Green Beauty: quà Tết","Vinanutrifood: hair care":"Vinanutrifood: chăm sóc tóc","Ancan key visual":"Key visual Ancan","Fucoidan 3000 banner":"Banner Fucoidan 3000","Forza: double infrared hob":"Forza: bếp hồng ngoại đôi","Forza: FZ-268 Lux gas stove":"Forza: bếp gas FZ-268 Lux","Forza: stainless steel 304":"Forza: inox 304","Forza: kitchen match":"Forza: bộ bếp đồng bộ","Forza recipe: braised pork belly":"Công thức Forza: thịt ba chỉ kho","Forza recipe: vegetarian ribs":"Công thức Forza: sườn chay","Shower fixtures social post":"Bài đăng mạng xã hội thiết bị phòng tắm",
+"Mom's Chicken: logo":"Mom's Chicken: logo","Mom's Chicken: round sign":"Mom's Chicken: biển tròn","Mom's Chicken: light box":"Mom's Chicken: hộp đèn","Mom's Chicken: cup and card":"Mom's Chicken: ly và thẻ","Mom's Chicken: opening poster":"Mom's Chicken: poster khai trương","Mom's Chicken: flyer":"Mom's Chicken: tờ rơi","Mom's Chicken: invitation":"Mom's Chicken: thiệp mời","Milkil: carton mockup":"Milkil: mockup hộp giấy","Milkil: in hand":"Milkil: cầm trên tay","Milkil: front panel":"Milkil: mặt trước","Milkil: side panel":"Milkil: mặt hông",
+"Winter corner shop":"Cửa hàng góc phố mùa đông","Little astronaut":"Phi hành gia nhỏ","Lip tint product render":"Render sản phẩm son tint",
+"Children’s school: home":"Trường học cho trẻ: trang chủ","Steel works: top page":"Nhà máy thép: trang chủ","Steel works: business":"Nhà máy thép: lĩnh vực kinh doanh","Steel works: company":"Nhà máy thép: giới thiệu công ty","Steel works: recruiting":"Nhà máy thép: tuyển dụng","Steel works: project gallery":"Nhà máy thép: thư viện dự án"
+};
+const L=x=>LANG==='vi'&&VX[x]||x;
+function applyStatic(){
+  document.documentElement.lang=LANG;
+  $$('[data-t]').forEach(e=>{if(e.dataset.en===undefined)e.dataset.en=e.innerHTML;const v=LANG==='vi'?VS[e.dataset.t]:null;e.innerHTML=v!=null?v:e.dataset.en});
+  $$('[data-ta]').forEach(e=>{const[a,k]=e.dataset.ta.split(':'),o='data-en-'+a;if(!e.hasAttribute(o))e.setAttribute(o,e.getAttribute(a)||'');const v=LANG==='vi'?VA[k]:null;e.setAttribute(a,v!=null?v:e.getAttribute(o))});
+  $$('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===LANG));
+}
+function setLang(l,save){
+  LANG=l;if(save){try{localStorage.setItem('lang',l)}catch(e){}}
+  applyStatic();cvLang();renderWorlds();if(window.labLang)labLang();
+}
+function pickLang(){
+  let l=null;
+  try{l=new URLSearchParams(location.search).get('lang')}catch(e){}
+  if(l!=='vi'&&l!=='en'){l=null;try{l=localStorage.getItem('lang')}catch(e){}}
+  if(l!=='vi'&&l!=='en')l=/^vi/i.test(navigator.language||'')?'vi':'en';
+  return l;
+}
+$$('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang,true));
+
+function show(i){at=(i+list.length)%list.length;const a=list[at];bimg.src=`img/${a.n}.webp`;bimg.alt=L(a.t);$('b',box).textContent=`${L(a.t)} (${at+1}/${list.length})`;$('.view',box).classList.toggle('tall',web);$('.view',box).scrollTop=0}
+function renderWorlds(){
+$('#map').replaceChildren();$$('#worlds>.wsec').forEach(x=>x.remove());
 W.forEach((w,wi)=>{
   const s=el('a',$('#map'),{className:'stage',href:'#'+w.id});
   if(w.link)el('b',s,{textContent:'▶'});else el('img',s,{src:th(w.cover),alt:''});
-  const d=el('div',s);el('span',d,{textContent:`${wi+1}. ${w.name}`});el('small',d,{textContent:w.link?'View on Drive':`${w.items.length} works`});
-  const sec=el('section',$('#worlds'),{className:'sec'+(w.dark?' dark':''),id:w.id}),c=el('div',sec,{className:'wrap'});
-  el('h2',el('div',c,{className:'head'}),{textContent:`Stage ${wi+1}: ${w.name}`});
-  if(w.note)el('p',c,{className:'note',textContent:w.note});
+  const d=el('div',s);el('span',d,{textContent:`${wi+1}. ${L(w.name)}`});el('small',d,{textContent:w.link?'View on Drive':LANG==='vi'?`${w.items.length} tác phẩm`:`${w.items.length} works`});
+  const sec=el('section',$('#worlds'),{className:'sec wsec'+(w.dark?' dark':''),id:w.id}),c=el('div',sec,{className:'wrap'});
+  el('h2',el('div',c,{className:'head'}),{textContent:(LANG==='vi'?`Màn ${wi+1}: `:`Stage ${wi+1}: `)+L(w.name)});
+  if(w.note)el('p',c,{className:'note',textContent:L(w.note)});
   let chips;
   if(w.link){const l=el('a',c,{className:'drive',href:w.link,target:'_blank',rel:'noopener'});el('span',l,{textContent:'Click here to view the banners'});el('small',l,{textContent:'Opens on Google Drive in a new tab'});return}
   if(w.tags)chips=el('div',c,{className:'chips'});
   const g=el('div',c,{className:w.web?'pages':'gal'});
   const btns=w.items.map(a=>{
     const b=el('button',g,{className:'art',type:'button'});b.style.setProperty('--r',a.w/a.h);
-    el('img',b,{src:th(a.n),alt:a.t,loading:'lazy',width:a.w,height:a.h});el('span',b,{textContent:a.t});
+    el('img',b,{src:th(a.n),alt:L(a.t),loading:'lazy',width:a.w,height:a.h});el('span',b,{textContent:L(a.t)});
     b.onclick=()=>{list=w.items.filter((_,i)=>!btns[i].hidden);web=!!w.web;show(list.indexOf(a));box.showModal()};
     return b});
-  if(chips)[['','All'],...w.tags].forEach(([k,n])=>{
+  if(chips)[['',LANG==='vi'?'Tất cả':'All'],...w.tags].forEach(([k,n])=>{
     const c=el('button',chips,{className:'chip',type:'button',textContent:n});c.setAttribute('aria-pressed',!k);
     c.onclick=()=>{$$('.chip',chips).forEach(x=>x.setAttribute('aria-pressed',x===c));w.items.forEach((a,i)=>btns[i].hidden=!!k&&a.g!==k)}});
 });
+if(window.labTile)labTile();
+}
 $$('[data-go]').forEach(b=>b.onclick=()=>show(at+ +b.dataset.go));
 $$('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
 $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
 box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)});
 let x0=null;bimg.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
 bimg.addEventListener('touchend',e=>{if(x0===null||web)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(at+(d<0?1:-1));x0=null});
-const cv=$('#cv');
-if(PDF)$('.bar b',cv).after(Object.assign(document.createElement('a'),{href:PDF,target:'_blank',textContent:'Download PDF'}));
+const cv=$('#cv');let pdfA=null;
+if(PDF){pdfA=Object.assign(document.createElement('a'),{target:'_blank'});$('.bar b',cv).after(pdfA)}
+function cvLang(){const vi=LANG==='vi',i=$('img',cv);i.dataset.src=vi?'img/cv-vi.webp':'img/cv.webp';i.alt=vi?'CV của Bùi Anh Vinh, một trang':'CV of Bùi Anh Vinh, one page';if(i.getAttribute('src'))i.src=i.dataset.src;
+ if(pdfA){pdfA.href=vi?PDF.replace('.pdf','_VI.pdf'):PDF;pdfA.textContent=vi?'Tải PDF':'Download PDF'}}
 $$('[data-cv]').forEach(b=>b.onclick=()=>{const i=$('img',cv);i.src=i.dataset.src;cv.showModal()});
-$('#copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('vinhbui110794@gmail.com');b.textContent='Copied'}catch{b.textContent='Select the address below'}};
+$('#copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('vinhbui110794@gmail.com');b.textContent=LANG==='vi'?'Đã sao chép':'Copied'}catch{b.textContent=LANG==='vi'?'Hãy chọn địa chỉ bên dưới':'Select the address below'}};
 /* running pixel hero on the XP bar */
 const sc=$('.xp canvas'),cx=sc.getContext('2d'),bar=$('.xp i');
 const F=[['..kkkk..','..kfff..','..ffff..','.kyyyk..','.fkyykf.','..kkkk..','..k..k..','.kk..kk.'],['..kkkk..','..kfff..','..ffff..','..yyyk..','..fyyf..','..kkkk..','...kk...','...kkk..']];
@@ -223,43 +287,47 @@ ph.complete?reveal():ph.onload=reveal;
 .lab-note{margin-top:12px;min-height:4.8em;border-left:4px solid var(--yel);padding-left:14px;font-size:15px}
 @media(max-width:860px){.lab-g{grid-template-columns:1fr;gap:14px}#lab ol{flex-direction:row;flex-wrap:wrap}#lab ol li{flex:none}.st{width:auto;font-size:16px}.st span{display:none}.st[aria-pressed=true] span{display:inline}}
 </style>
-<section class="sec" id="lab"><div class="wrap"><div class="head"><h2>Bonus stage: AI banner workflow</h2></div>
-<p class="note">A personal practice project: one launch banner, from references to final file, produced with AI tools. I direct the AI with references and written rules, check its output against the character designs, then assemble the result in layers.</p>
-<p class="src">Character references are taken from the <a href="https://negi-lab.com/gamewiki/SevenKnightsReBirth/index.html" target="_blank" rel="noopener">Seven Knights Re:BIRTH wiki on negi-lab.com</a>. The characters belong to their owners. This is not official or commercial work.</p>
+<section class="sec" id="lab"><div class="wrap"><div class="head"><h2 data-t="lab.h">Bonus stage: AI banner workflow</h2></div>
+<p class="note" data-t="lab.p">A personal practice project: one launch banner, from references to final file, produced with AI tools. I direct the AI with references and written rules, check its output against the character designs, then assemble the result in layers.</p>
+<p class="src" data-t="lab.src">Character references are taken from the <a href="https://negi-lab.com/gamewiki/SevenKnightsReBirth/index.html" target="_blank" rel="noopener">Seven Knights Re:BIRTH wiki on negi-lab.com</a>. The characters belong to their owners. This is not official or commercial work.</p>
 <div class="tabs"></div>
-<div class="lab-g"><button type="button" class="screen" aria-label="Open full size"></button><div><ol></ol><p class="lab-note" aria-live="polite"></p></div></div></div></section>
+<div class="lab-g"><button type="button" class="screen" aria-label="Open full size" data-ta="aria-label:full"></button><div><ol></ol><p class="lab-note" aria-live="polite"></p></div></div></div></section>
 <script>
 (()=>{
 const T=[
- {name:'AI workflow',steps:[
-  ['w1','Direct with references','A reference sets the pose and layout, character art sets each identity, and the prompt states what may change and what must stay.'],
-  ['w2','Generate the key art','The first full composition: check pose, depth and colour balance before spending time on detail.'],
-  ['w3','Match the details','Close-up crops of costume and face go back into the model, so the hero matches the original design.'],
-  ['w4','Build the headline','An assistant writes several typography prompts, the generator renders each, and I pick and refine one.'],
-  ['w5','Scale the CTA buttons','Shape, texture and copy inputs feed one master prompt that returns a set of button options.']]},
- {name:'Build the banner',steps:[
-  ['s1','Background','A red and blue storm sky splits the frame into two sides.'],
-  ['s2','Main hero','The lead character goes in first, with the reaching hand closest to the viewer.'],
-  ['s3','Supporting cast','Two allies and a silhouette add depth, tied together by a blue energy sweep.'],
-  ['s4','Light and effects','Stronger glow and streaks lead the eye to the hero.'],
-  ['s5','Colour and contrast','Darker edges and a unified grade keep the centre readable.'],
-  ['s6','Final banner','Headline and call to action are placed for the ad. Logos are blacked out here.']]},
- {name:'Layers',layers:[['bg','Sky'],['dark','Silhouette'],['knight','Winged knight'],['red','Swordswoman'],['teo','Main hero'],['fx','Energy']]}
+ {name:['AI workflow','Quy trình AI'],steps:[
+  ['w1',['Direct with references','Định hướng bằng tham chiếu'],['A reference sets the pose and layout, character art sets each identity, and the prompt states what may change and what must stay.','Một ảnh tham chiếu quyết định tư thế và bố cục, ảnh nhân vật quyết định nhận dạng từng người, còn prompt nêu rõ cái gì được đổi và cái gì phải giữ nguyên.']],
+  ['w2',['Generate the key art','Tạo key art'],['The first full composition: check pose, depth and colour balance before spending time on detail.','Bố cục đầy đủ đầu tiên: kiểm tra tư thế, chiều sâu và cân bằng màu trước khi tốn thời gian vào chi tiết.']],
+  ['w3',['Match the details','Khớp chi tiết'],['Close-up crops of costume and face go back into the model, so the hero matches the original design.','Ảnh cận cảnh trang phục và gương mặt được đưa lại vào mô hình, để nhân vật chính khớp với thiết kế gốc.']],
+  ['w4',['Build the headline','Dựng tiêu đề'],['An assistant writes several typography prompts, the generator renders each, and I pick and refine one.','Một trợ lý AI viết nhiều prompt cho kiểu chữ, công cụ tạo ảnh render từng bản, tôi chọn một bản rồi tinh chỉnh.']],
+  ['w5',['Scale the CTA buttons','Mở rộng nút CTA'],['Shape, texture and copy inputs feed one master prompt that returns a set of button options.','Hình dạng, chất liệu và nội dung chữ được đưa vào một prompt gốc để cho ra một bộ nút CTA để chọn.']]]},
+ {name:['Build the banner','Dựng banner'],steps:[
+  ['s1',['Background','Nền'],['A red and blue storm sky splits the frame into two sides.','Bầu trời bão đỏ và xanh chia khung hình thành hai phía.']],
+  ['s2',['Main hero','Nhân vật chính'],['The lead character goes in first, with the reaching hand closest to the viewer.','Nhân vật chính được đặt vào đầu tiên, bàn tay vươn ra ở gần người xem nhất.']],
+  ['s3',['Supporting cast','Nhân vật phụ'],['Two allies and a silhouette add depth, tied together by a blue energy sweep.','Hai đồng đội và một bóng đen tạo chiều sâu, nối với nhau bằng một vệt năng lượng xanh.']],
+  ['s4',['Light and effects','Ánh sáng và hiệu ứng'],['Stronger glow and streaks lead the eye to the hero.','Ánh sáng và vệt sáng mạnh hơn dẫn mắt về phía nhân vật chính.']],
+  ['s5',['Colour and contrast','Màu sắc và tương phản'],['Darker edges and a unified grade keep the centre readable.','Viền tối hơn và tông màu thống nhất giữ phần trung tâm dễ đọc.']],
+  ['s6',['Final banner','Banner hoàn chỉnh'],['Headline and call to action are placed for the ad. Logos are blacked out here.','Tiêu đề và nút kêu gọi hành động được đặt cho quảng cáo. Logo đã được che đen ở đây.']]]},
+ {name:['Layers','Các layer'],layers:[['bg',['Sky','Bầu trời']],['dark',['Silhouette','Bóng đen']],['knight',['Winged knight','Hiệp sĩ có cánh']],['red',['Swordswoman','Nữ kiếm sĩ']],['teo',['Main hero','Nhân vật chính']],['fx',['Energy','Năng lượng']]],
+  note:['Each element is kept as its own layer, so it can be moved or swapped for other sizes. Switch layers off to see how the banner is built.','Mỗi thành phần được giữ ở một layer riêng, nên có thể di chuyển hoặc thay thế khi đổi kích thước. Tắt từng layer để thấy banner được dựng như thế nào.']}
 ];
-const sec=$('#lab'),screen=$('.screen',sec),ol=$('ol',sec),note=$('.lab-note',sec);let tab,at;
+const g=a=>a[LANG==='vi'?1:0];
+const sec=$('#lab'),screen=$('.screen',sec),ol=$('ol',sec),note=$('.lab-note',sec);let tab,ti=0,at=0,loaded=false;
 const full=(n,t)=>({n:'p-'+n,t});
-function pick(i){at=i;$$('.st',ol).forEach((b,k)=>b.setAttribute('aria-pressed',k===i));const s=tab.steps[i];screen.replaceChildren();el('img',screen,{src:`img/p-${s[0]}.webp`,alt:s[1]});note.textContent=s[2]}
-function open(t){tab=t;$$('.chip',sec).forEach(c=>c.setAttribute('aria-pressed',c.textContent===t.name));ol.replaceChildren();screen.replaceChildren();
- if(t.steps){t.steps.forEach((s,i)=>{const b=el('button',el('li',ol),{type:'button',className:'st'});el('b',b,{textContent:i+1});el('span',b,{textContent:s[1]});b.onclick=()=>pick(i)});pick(0)}
- else{note.textContent='Each element is kept as its own layer, so it can be moved or swapped for other sizes. Switch layers off to see how the banner is built.';
-  t.layers.forEach(([k,n],i)=>{const im=el('img',screen,{src:`img/p-a-${k}.webp`,alt:n});const b=el('button',el('li',ol),{type:'button',className:'st'});el('b',b,{textContent:i+1});el('span',b,{textContent:n});b.setAttribute('aria-pressed',true);
+function pick(i){at=i;$$('.st',ol).forEach((b,k)=>b.setAttribute('aria-pressed',k===i));const s=tab.steps[i];screen.replaceChildren();el('img',screen,{src:`img/p-${s[0]}.webp`,alt:g(s[1])});note.textContent=g(s[2])}
+function open(k){ti=k;tab=T[k];loaded=true;$$('.chip',sec).forEach((c,j)=>c.setAttribute('aria-pressed',j===k));ol.replaceChildren();screen.replaceChildren();
+ if(tab.steps){tab.steps.forEach((s,i)=>{const b=el('button',el('li',ol),{type:'button',className:'st'});el('b',b,{textContent:i+1});el('span',b,{textContent:g(s[1])});b.onclick=()=>pick(i)});pick(0)}
+ else{note.textContent=g(tab.note);
+  tab.layers.forEach(([k2,n],i)=>{const im=el('img',screen,{src:`img/p-a-${k2}.webp`,alt:g(n)});const b=el('button',el('li',ol),{type:'button',className:'st'});el('b',b,{textContent:i+1});el('span',b,{textContent:g(n)});b.setAttribute('aria-pressed',true);
    b.onclick=()=>{im.hidden=!im.hidden;b.setAttribute('aria-pressed',!im.hidden)}})}}
-T.forEach(t=>{const c=el('button',$('.tabs',sec),{type:'button',className:'chip',textContent:t.name});c.onclick=()=>open(t)});
-screen.onclick=()=>{if(!tab.steps)return;list=tab.steps.map(s=>full(s[0],s[1]));web=false;show(at);box.showModal()};
+T.forEach((t,k)=>{const c=el('button',$('.tabs',sec),{type:'button',className:'chip',textContent:g(t.name)});c.onclick=()=>open(k)});
+screen.onclick=()=>{if(!tab.steps)return;list=tab.steps.map(s=>full(s[0],g(s[1])));web=false;show(at);box.showModal()};
 $('#worlds').prepend(sec);
 /* load images only when the section is near */
-new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){open(T[0]);o.disconnect()}},{rootMargin:'600px'}).observe(sec);
-const tile=el('a',$('#map'),{className:'stage bonus',href:'#lab'});el('b',tile,{textContent:'AI'});el('div',tile,{innerHTML:'<span>Bonus: AI workflow</span><small>Practice</small>'});
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){open(0);o.disconnect()}},{rootMargin:'600px'}).observe(sec);
+window.labTile=()=>{const tile=el('a',$('#map'),{className:'stage bonus',href:'#lab'});el('b',tile,{textContent:'AI'});el('div',tile,{innerHTML:LANG==='vi'?'<span>Thưởng: quy trình AI</span><small>Thực hành</small>':'<span>Bonus: AI workflow</span><small>Practice</small>'})};
+window.labLang=()=>{$$('.chip',sec).forEach((c,j)=>c.textContent=g(T[j].name));if(loaded){const keep=at,k=ti;open(k);if(tab.steps&&keep)pick(keep)}};
+setLang(pickLang(),false);
 })();
 </script>
 </body></html>
