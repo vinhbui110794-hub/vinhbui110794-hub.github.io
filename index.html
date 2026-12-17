@@ -1,220 +1,345 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
 <title>Bùi Anh Vinh, Game Marketing Designer</title>
-<meta name="claude:search" content="Personal design portfolio with a pixel-game look in black and yellow. Visitors pick a stage to browse game ad banners, branding, packaging, 3D practice and web design work, and read the CV.">
+<meta name="claude:search" content="Personal design portfolio of a game marketing graphic designer in Hà Nội: selected ad banners and key visuals, an AI banner workflow, experience, and CV.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="artifact-thumbnail" href="thumb.png">
 <style>
-@font-face{font-family:'Lato';font-weight:400;font-display:swap;src:url(f/lato-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Lato';font-weight:700;font-display:swap;src:url(f/lato-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Jersey';font-weight:400 700;font-display:swap;size-adjust:118%;src:url(f/jersey-10-latin-400-normal.woff2) format('woff2')}
-:root{--ink:#18171c;--ink2:#242329;--yel:#ffc21e;--paper:#f6f4ee;--mut:#66636d;--px:'Jersey',Impact,sans-serif}
-@font-face{font-family:BVP;font-weight:400;font-display:swap;src:url(f/be-vietnam-pro-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:BVP;font-weight:400;font-display:swap;src:url(f/be-vietnam-pro-vietnamese-400-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}@font-face{font-family:BVP;font-weight:700;font-display:swap;src:url(f/be-vietnam-pro-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:BVP;font-weight:700;font-display:swap;src:url(f/be-vietnam-pro-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-html[lang=vi]{--px:'BVP',system-ui,sans-serif}
-html[lang=vi] .hero h1,html[lang=vi] .hud .me,html[lang=vi] .stage>b,html[lang=vi] .slot,html[lang=vi] .lang button{font-family:'Jersey',Impact,sans-serif}
-html[lang=vi] h2,html[lang=vi] h3{line-height:1.25}
-html[lang=vi] .hud nav a{font:700 14px var(--px)}
-html[lang=vi] .btn{font:700 15px/1 var(--px);padding:14px 18px}
-html[lang=vi] .hud .btn{font-size:14px;padding:10px 13px}
-html[lang=vi] .role{font:700 clamp(14px,1.7vw,18px)/1.4 var(--px);padding:7px 14px}
-html[lang=vi] .stats b{font:700 23px/1.3 var(--px)}
-html[lang=vi] .head h2{font-size:clamp(23px,3.2vw,34px)}
-html[lang=vi] .stage div{font:700 16px/1.35 var(--px)}
-html[lang=vi] .stage small{font:400 13px var(--px)}
-html[lang=vi] .chip{font:700 14px var(--px);padding:7px 12px}
-html[lang=vi] .q time{font:700 13px var(--px)}
-html[lang=vi] .q h3{font-size:20px}
-html[lang=vi] .inv h3{font-size:18px}
-html[lang=vi] .st{font:700 15px/1.35 var(--px)}
-html[lang=vi] .bar b,html[lang=vi] .bar button,html[lang=vi] .bar a{font:700 15px/1.3 var(--px)}
-html[lang=vi] .over h2{font-size:clamp(38px,7vw,72px)}
-html[lang=vi] .card dt{font:700 14px var(--px)}
-@media(max-width:860px){html[lang=vi] .stage div{font-size:14px}}
-html[lang=vi] body{font-family:'BVP',system-ui,sans-serif;font-size:15.5px;line-height:1.62}
+@font-face{font-family:BVP;font-weight:400;font-display:swap;src:url(f/be-vietnam-pro-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:BVP;font-weight:400;font-display:swap;src:url(f/be-vietnam-pro-vietnamese-400-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}@font-face{font-family:BVP;font-weight:500;font-display:swap;src:url(f/be-vietnam-pro-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:BVP;font-weight:500;font-display:swap;src:url(f/be-vietnam-pro-vietnamese-500-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}@font-face{font-family:BVP;font-weight:700;font-display:swap;src:url(f/be-vietnam-pro-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:BVP;font-weight:700;font-display:swap;src:url(f/be-vietnam-pro-vietnamese-700-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}@font-face{font-family:BVP;font-weight:800;font-display:swap;src:url(f/be-vietnam-pro-latin-800-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:BVP;font-weight:800;font-display:swap;src:url(f/be-vietnam-pro-vietnamese-800-normal.woff2) format('woff2');unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+:root{--ink:#16151a;--ink2:#201f26;--ink3:#2d2c35;--yel:#ffc21e;--paper:#f7f5ef;--paper2:#efebe0;--line:#e0dbcc;--mut:#6a6772;--ydeep:#8a6400;--pix:'Jersey',Impact,sans-serif;--sans:'BVP',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:66px}
-body{background:var(--paper);color:var(--ink);font:400 16px/1.6 Lato,system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 16.5px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3,.px{font-family:var(--px);font-weight:700;line-height:1.1}
+h1,h2,h3{font-weight:800;line-height:1.12;letter-spacing:-.015em}
 button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
-:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-.btn{display:inline-block;font:700 18px/1 var(--px);padding:14px 20px;background:var(--yel);color:var(--ink);text-decoration:none;box-shadow:0 5px 0 #a87b00;clip-path:polygon(0 4px,4px 4px,4px 0,calc(100% - 4px) 0,calc(100% - 4px) 4px,100% 4px,100% 100%,0 100%)}
-.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #a87b00}
-.btn.alt{background:var(--ink2);color:#fff;box-shadow:0 5px 0 #000}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
 .dark{background:var(--ink);color:#fff}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 15px/1 var(--sans);padding:14px 24px;border-radius:999px;border:1.5px solid currentColor;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.pill.solid{background:var(--yel);border-color:var(--yel);color:var(--ink)}
+.pill.solid:hover{background:#ffd34f;border-color:#ffd34f}
+.pill:not(.solid):hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.dark .pill:not(.solid):hover{background:#fff;border-color:#fff;color:var(--ink)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-</style></head><body>
 
-<style>
-.hud{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff}
-.hud .wrap{display:flex;align-items:center;gap:22px;height:56px}
-.hud .me{font:700 20px var(--px);color:var(--yel);text-decoration:none;margin-right:auto;white-space:nowrap}
-.lang{display:flex;border:2px solid var(--yel);flex:none}
-.lang button{font:700 16px/1 'Jersey',Impact,sans-serif;padding:7px 11px;background:var(--ink2);color:#fff}
-.lang button+button{border-left:2px solid var(--yel)}
+/* header */
+.hud{position:sticky;top:0;z-index:30;background:rgba(22,21,26,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.hud .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.hud .me{font:400 24px/1 var(--pix);color:var(--yel);text-decoration:none;margin-right:auto;white-space:nowrap;letter-spacing:.02em}
+.hud nav{display:flex;gap:28px;height:100%}
+.hud nav a{position:relative;display:flex;align-items:center;text-decoration:none;font:500 14.5px var(--sans);color:#c9c6d1;transition:color .2s}
+.hud nav a:hover,.hud nav a[aria-current]{color:#fff}
+.hud nav a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--yel)}
+.lang{display:flex;padding:3px;border:1px solid rgba(255,255,255,.22);border-radius:999px;flex:none}
+.lang button{font:700 12.5px/1 var(--sans);padding:7px 12px;border-radius:999px;color:#c9c6d1}
 .lang button[aria-pressed=true]{background:var(--yel);color:var(--ink)}
-.lang button:not([aria-pressed=true]):hover{color:var(--yel)}
-.hud nav{display:flex;gap:20px}.hud nav a{text-decoration:none;font:500 17px var(--px)}.hud nav a:hover{color:var(--yel)}
-.hud .btn{font-size:16px;padding:9px 14px;box-shadow:0 3px 0 #a87b00}
-.xp{height:5px;background:var(--ink2);position:relative}
-.xp i{position:absolute;inset:0 auto 0 0;background:var(--yel);width:0}
-.xp canvas{position:absolute;bottom:0;left:0;width:24px;height:24px;image-rendering:pixelated;pointer-events:none;opacity:0}
-@media(max-width:640px){.hud nav{display:none}.hud .wrap{gap:12px}.hud .me{font-size:18px}}
+.hud .pill{padding:10px 18px;font-size:14px}
+@media(max-width:820px){.hud nav{display:none}.hud .wrap{gap:12px}}
+
+/* hero */
 .hero{position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;top:-40px;right:-150px;width:460px;height:280px;transform:rotate(45deg);background:linear-gradient(var(--yel) 0 80px,transparent 80px 108px,var(--ink2) 108px 160px,transparent 160px)}
-.hero .wrap{display:grid;grid-template-columns:300px 1fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:76px;position:relative;z-index:1}
-.photo{position:relative;aspect-ratio:310/337;box-shadow:14px 14px 0 var(--yel)}
-.photo img,.photo canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(ellipse at 82% 30%,#000 0,transparent 62%);mask-image:radial-gradient(ellipse at 82% 30%,#000 0,transparent 62%)}
+.hero .top{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:80px;align-items:center;padding-top:88px;padding-bottom:84px}
+.hero h1{font:400 clamp(60px,9.6vw,142px)/.92 var(--pix);letter-spacing:.01em;font-weight:400}
+.role{margin-top:24px;font:700 clamp(18px,2vw,24px)/1.3 var(--sans);color:var(--yel)}
+.hero p{max-width:44ch;margin:16px 0 34px;color:#cfccd8;font-size:clamp(17px,1.6vw,19.5px);line-height:1.6}
+.photo{position:relative;aspect-ratio:310/337}
+.photo::before{content:"";position:absolute;inset:0;border:2px solid var(--yel);border-radius:6px;transform:translate(16px,16px)}
+.photo img,.photo canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:6px;object-fit:cover}
 .photo canvas{image-rendering:pixelated}
-.hero h1{font-size:clamp(46px,8.4vw,104px);letter-spacing:.01em}
-.role{display:inline-block;background:var(--yel);color:var(--ink);font:700 clamp(17px,2.2vw,25px)/1.3 var(--px);padding:6px 14px;margin:14px 0 20px}
-.hero p{max-width:54ch;color:#d5d3da;margin-bottom:28px}
-.cta{display:flex;gap:16px;flex-wrap:wrap}
-.ground{height:12px;background:repeating-linear-gradient(90deg,var(--ink) 0 12px,var(--yel) 12px 24px)}
-.stats{background:var(--yel)}
-.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding-top:18px;padding-bottom:22px}
-.stats b{display:block;font:700 28px/1.2 var(--px)}.stats span{font-size:14px;line-height:1.4;display:block}
-@media(max-width:780px){.hero .wrap{grid-template-columns:1fr;gap:40px;padding-top:44px}.photo{width:min(240px,70%)}.stats .wrap{grid-template-columns:1fr}}
-</style>
+.stats{position:relative;border-top:1px solid rgba(255,255,255,.12)}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.stats .wrap>div{padding:26px 24px 30px 0}
+.stats .wrap>div+div{padding-left:32px;border-left:1px solid rgba(255,255,255,.12)}
+.stats b{display:block;font:800 clamp(22px,2.4vw,28px)/1.2 var(--sans);color:var(--yel)}
+.stats span{display:block;font-size:14.5px;line-height:1.45;color:#bdbac6;margin-top:2px}
+@media(max-width:860px){.hero .top{grid-template-columns:1fr;gap:56px;padding-top:56px;padding-bottom:64px}.photo{width:min(260px,72%);margin-right:16px}.stats .wrap{grid-template-columns:1fr}.stats .wrap>div,.stats .wrap>div+div{padding:18px 0;border-left:0;border-top:1px solid rgba(255,255,255,.12)}.stats .wrap>div:first-child{border-top:0}}
+
+/* sections */
+.sec{padding:104px 0}
+.sec h2{font-size:clamp(32px,4.4vw,52px)}
+.note{max-width:60ch;color:var(--mut);font-size:17px;margin-top:14px}
+.dark .note{color:#b9b6c2}
+@media(max-width:700px){.sec{padding:68px 0}}
+
+.ab-g{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:88px;align-items:start;margin-top:36px}
+.ab-t p{max-width:58ch;color:#3b3942}
+.ab-t p+p{margin-top:18px}
+.ab-t .lead{font:500 clamp(20px,2vw,24px)/1.5 var(--sans);color:var(--ink)}
+.facts div{padding:17px 0;border-top:1px solid var(--line)}
+.facts div:last-child{border-bottom:1px solid var(--line)}
+.facts dt{font-size:13.5px;color:var(--mut)}
+.facts dd{font:600 17px/1.4 var(--sans);margin-top:2px}
+@media(max-width:860px){.ab-g{grid-template-columns:1fr;gap:40px}}
+
+/* work */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:32px 0 26px}
+.chip{font:600 14px/1 var(--sans);padding:10px 17px;border-radius:999px;border:1.5px solid var(--line);color:var(--ink);transition:border-color .2s,background .2s,color .2s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.gal{display:flex;gap:16px;align-items:flex-start;margin-top:32px}
+.chips+.gal{margin-top:0}
+.col{flex:1;min-width:0;display:flex;flex-direction:column;gap:16px}
+.art{display:block;width:100%;text-align:left}
+.art[hidden]{display:none}
+.art img{width:100%;height:auto;border-radius:6px;background:#e7e2d4;transition:transform .25s,box-shadow .25s}
+.art:hover img{transform:translateY(-3px);box-shadow:0 16px 30px -14px rgba(22,21,26,.45)}
+.art:focus-visible{outline:0}.art:focus-visible img{outline:3px solid var(--yel);outline-offset:3px}
+.pages{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:8px}
+.pages .art img{aspect-ratio:3/4;object-fit:cover;object-position:top;border:1px solid var(--line);transition:object-position 6s linear,box-shadow .25s}
+.pages .art:hover img,.pages .art:focus-visible img{object-position:bottom;transform:none}
+.gal-more{display:flex;justify-content:center;margin-top:40px}
+@media(max-width:700px){.gal,.col{gap:10px}.pages{grid-template-columns:1fr 1fr;gap:12px}}
+
+/* ai workflow */
+.src{max-width:64ch;margin-top:18px;border-left:3px solid rgba(255,255,255,.22);padding-left:14px;font-size:14px;line-height:1.55;color:#aaa7b4}
+.src a{color:var(--yel);text-underline-offset:3px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 18px}
+.dark .chip{border-color:rgba(255,255,255,.25);color:#fff}
+.dark .chip:hover{border-color:#fff}
+.dark .chip[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:var(--ink)}
+.lab-g{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:28px;align-items:start}
+.screen{position:relative;aspect-ratio:16/9;width:100%;background:#0c0c10;border:1px solid rgba(255,255,255,.14);border-radius:10px;display:block;padding:0;overflow:hidden;cursor:zoom-in}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.screen img[hidden]{display:none}
+#lab ol{list-style:none;display:flex;flex-direction:column;gap:8px}
+.st{display:grid;grid-template-columns:26px 1fr;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.14);font:600 15px/1.35 var(--sans);color:#cfccd8;transition:border-color .2s,background .2s}
+.st:hover{border-color:rgba(255,255,255,.4)}
+.st b{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);color:#fff;font:700 12px var(--sans)}
+.st[aria-pressed=true]{border-color:var(--yel);background:rgba(255,194,30,.1);color:#fff}
+.st[aria-pressed=true] b{background:var(--yel);color:var(--ink)}
+.lab-note{margin-top:18px;min-height:4.8em;border-left:3px solid var(--yel);padding-left:14px;font-size:15.5px;line-height:1.6;color:#cfccd8}
+@media(max-width:860px){.lab-g{grid-template-columns:1fr;gap:16px}#lab ol{flex-direction:row;flex-wrap:wrap}#lab ol li{flex:none}.st{width:auto;grid-template-columns:26px;padding:8px}.st span{display:none}.st[aria-pressed=true]{grid-template-columns:26px 1fr;padding:8px 14px 8px 8px}.st[aria-pressed=true] span{display:inline}}
+
+/* path */
+.path-lead{font:500 clamp(20px,2.2vw,26px)/1.45 var(--sans);max-width:31em;margin-top:22px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;list-style:none}
+.steps li{position:relative;padding:30px 30px 0 0}
+.steps li::before{content:"";position:absolute;top:6px;left:0;right:0;height:2px;background:var(--line)}
+.steps li::after{content:"";position:absolute;top:0;left:0;width:14px;height:14px;border-radius:50%;background:var(--yel);box-shadow:0 0 0 4px var(--paper)}
+.steps li:last-child::before{right:auto;width:60%;background:linear-gradient(90deg,var(--line),transparent)}
+.steps li:last-child::after{background:var(--ink);box-shadow:0 0 0 4px var(--paper),0 0 0 6px var(--yel)}
+.steps time{font:600 14px/1.4 var(--sans);color:var(--mut)}
+.steps h3{font-size:22px;margin:6px 0 2px}
+.steps em{display:block;font-style:normal;font-size:15px;color:var(--mut);margin-bottom:12px}
+.steps p{font-size:15.5px;line-height:1.6;color:#3b3942}
+@media(max-width:900px){.steps{grid-template-columns:1fr;margin-top:40px;padding-left:30px;border-left:2px solid var(--line);margin-left:6px}
+.steps li{padding:0 0 34px}.steps li:last-child{padding-bottom:0}
+.steps li::before{display:none}.steps li::after{left:-38px;top:5px}.steps li:last-child::before{display:none}}
+
+/* skills */
+.sk-g{display:grid;grid-template-columns:1.15fr 1fr 1.4fr .9fr;gap:48px;margin-top:40px}
+.sk-g h3{font:700 15px/1.3 var(--sans);color:var(--mut);margin:0 0 14px;letter-spacing:0}
+.sk-g p{margin-top:8px;font-size:15.5px;line-height:1.55}
+.slots{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.slot{aspect-ratio:1;border-radius:12px;background:var(--ink);border:2px solid var(--c);color:var(--c);display:grid;place-items:center;font:800 20px var(--sans)}
+.sw-names{font-size:13px!important;color:var(--mut);margin-top:12px!important;line-height:1.5}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.tags li{display:flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px 7px 12px;font:600 14px var(--sans)}
+.tags li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
+@media(max-width:1000px){.sk-g{grid-template-columns:1fr 1fr;gap:40px}}
+@media(max-width:560px){.sk-g{grid-template-columns:1fr}}
+
+
+/* taste + work blocks */
+.taste{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+.taste h3{font:700 15px/1.3 var(--sans);color:var(--mut);margin-bottom:22px;letter-spacing:0}
+.taste ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:36px}
+.taste li{position:relative;padding-top:18px}
+.taste li::before{content:"";position:absolute;top:0;left:0;width:28px;height:4px;background:var(--yel)}
+.taste b{display:block;font:800 18px/1.3 var(--sans);letter-spacing:-.01em;margin-bottom:6px}
+.taste span{display:block;font-size:15px;line-height:1.55;color:#4a4752}
+@media(max-width:900px){.taste ul{grid-template-columns:1fr 1fr;gap:30px}}
+@media(max-width:560px){.taste ul{grid-template-columns:1fr}}
+.blk{margin-top:76px}
+.blk:first-of-type{margin-top:60px}
+.blk h3{font-size:clamp(26px,3vw,36px)}
+.blk .note{margin-top:8px}
+.grp{margin-top:30px}
+.grp h4{font:700 15px/1.3 var(--sans);color:var(--mut);margin-bottom:14px}
+.gal-more{margin-top:26px}
+
+/* case studies */
+.case{padding:104px 0}
+.case-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:72px;align-items:start;margin-bottom:56px}
+.case h2{font-size:clamp(40px,6vw,76px);line-height:1}
+.case-k{margin-top:16px;font:600 17px/1.4 var(--sans)}
+.case-p p{max-width:56ch}.case-p p+p{margin-top:16px}
+@media(max-width:860px){.case-head{grid-template-columns:1fr;gap:28px;margin-bottom:40px}.case{padding:68px 0}}
+.fig{display:block;overflow:hidden;border-radius:8px;padding:0;position:relative}
+.fig img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.fig:hover img{transform:scale(1.035)}
+.fig:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.sw{list-style:none;display:flex;gap:18px;flex-wrap:wrap}
+.sw li{display:flex;align-items:center;gap:9px;font:600 13px var(--sans)}
+.sw i{width:28px;height:28px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(128,128,128,.35)}
+/* Mom's Chicken: deep red room, a quiet identity row then the campaign */
+.case-mom{background:#180d0e;color:#f4f1e9}
+.case-mom .case-k{color:#ef8a92}
+.case-mom .case-p p{color:#d9d2c6}
+.mom-g{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.mom-g .a{grid-column:span 3;aspect-ratio:1}
+.mom-g .b{grid-column:span 3;aspect-ratio:5/7}
+.mom-g .b3{grid-column:span 6;display:flex;flex-direction:column;gap:20px;justify-content:space-between}
+.mom-g .c{aspect-ratio:16/9}
+.mom-g .b3 .sw{color:#d9d2c6}
+@media(max-width:860px){.mom-g{grid-template-columns:1fr 1fr;gap:10px}.mom-g .a,.mom-g .b{grid-column:span 1}.mom-g .b3{grid-column:span 2}}
+/* Milkil: a sky-blue room with the flat artwork laid out like a dieline */
+.case-milk{background:#e3f1fb;color:#0f2e49}
+.case-milk .case-k{color:#2b6a9a}
+.case-milk .case-p p{color:#1d4466}
+.milk-g{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.milk-g .m1{grid-column:span 7;aspect-ratio:3/2}
+.milk-g .m2{grid-column:span 5}
+.dieline{grid-column:span 12;background:#fff;border-radius:12px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.dieline figure{display:flex;flex-direction:column;gap:12px;align-items:center}
+.dieline .fig{width:100%;background:#fff}
+.dieline .fig{display:flex;justify-content:center}
+.dieline .fig img{width:auto;height:auto;max-width:100%;max-height:380px;object-fit:contain}
+.dieline figcaption{font:600 13px var(--sans);color:#2b6a9a}
+.milk-g .sw{grid-column:span 12;color:#1d4466;margin-top:6px}
+@media(max-width:860px){.milk-g .m1,.milk-g .m2{grid-column:span 12}.milk-g .m2{aspect-ratio:4/3}.dieline{grid-template-columns:1fr;padding:18px}}
+
+/* more work */
+#more{background:var(--paper2)}
+#more-toggle{margin-top:30px}
+.sub{margin-top:64px}
+.subh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.subh h3{font-size:28px}.subh span{color:var(--mut);font-size:14px}
+#more-body .note{margin-bottom:6px}
+
+/* contact */
+.over h2{font-size:clamp(40px,7vw,92px);line-height:1;max-width:14ch}
+.over p{margin:22px 0 34px;max-width:44ch;color:#cfccd8;font-size:19px}
+.over{padding:112px 0 96px}
+.over .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:64px;align-items:end}
+.lines{line-height:2;color:#b9b6c2;user-select:all;border-left:1px solid rgba(255,255,255,.14);padding-left:32px}
+@media(max-width:860px){.over .wrap{grid-template-columns:1fr;gap:44px}.lines{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.14);padding-top:24px}}
+
+/* dialogs */
+dialog{border:0;border-radius:14px;background:var(--ink);color:#fff;width:min(1200px,96vw);max-width:96vw;height:92vh;max-height:92vh;margin:auto;padding:0;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:rgba(10,10,14,.86);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;flex:none}
+.bar b{margin-right:auto;font:600 15px/1.3 var(--sans)}
+.bar button,.bar a{font:600 14px/1 var(--sans);min-width:40px;padding:10px 14px;border-radius:999px;background:var(--ink3);text-decoration:none;color:#fff;text-align:center}
+.bar button:hover,.bar a:hover{background:var(--yel);color:var(--ink)}
+.view{flex:1;min-height:0;overflow:auto;display:flex;padding:0 16px 16px}
+.view img{margin:auto;max-height:100%;object-fit:contain;min-width:0;min-height:0;border-radius:6px}
+.view.tall img{max-height:none;margin:0 auto;height:max-content;width:min(100%,1100px)}
+</style></head><body>
 <header class="hud"><div class="wrap"><a class="me" href="#top">BÙI ANH VINH</a>
-<nav><a href="#about" data-t="n.about">About</a><a href="#stages" data-t="n.stages">Stages</a><a href="#lab" data-t="n.lab">AI workflow</a><a href="#quest" data-t="n.quest">Quest log</a><a href="#contact" data-t="n.contact">Contact</a></nav>
+<nav aria-label="Sections"><a href="#about" data-t="n.about">About</a><a href="#path" data-t="n.path">Path</a><a href="#case-mom" data-t="n.cases">Projects</a><a href="#lab" data-t="n.lab">AI workflow</a><a href="#web" data-t="n.web">Web</a><a href="#work" data-t="n.work">Banners</a><a href="#contact" data-t="n.contact">Contact</a></nav>
 <div class="lang" role="group" aria-label="Language" data-ta="aria-label:lang"><button type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="vi" aria-label="Tiếng Việt" aria-pressed="false">VI</button></div>
-<button class="btn" data-cv data-t="cv">View CV</button></div><div class="xp" aria-hidden="true"><i></i><canvas width="8" height="8"></canvas></div></header>
+<button class="pill solid" data-cv data-t="cv">View CV</button></div></header>
 <main id="top">
-<section class="hero dark"><div class="wrap">
-<div class="photo"><img src="img/me.jpg" alt="Portrait of Bùi Anh Vinh" data-ta="alt:photo"></div>
+<section class="hero dark"><div class="wrap top">
 <div><h1>BÙI ANH VINH</h1><div class="role">Game Marketing Graphic Designer</div>
 <p data-t="hero.p">Game ad banners and motion, from idea to final asset, fast.</p>
-<div class="cta"><a class="btn" href="#stages" data-t="hero.start">▶ Press start</a><a class="btn alt" href="#contact" data-t="hero.hire">Hire me</a></div></div>
-</div></section>
-<div class="ground" aria-hidden="true"></div>
+<div class="cta"><a class="pill solid" href="#work" data-t="hero.work">View work</a><a class="pill" href="#contact" data-t="hero.hire">Hire me</a></div></div>
+<div class="photo"><img src="img/me.jpg" alt="Portrait of Bùi Anh Vinh" data-ta="alt:photo"></div>
+</div>
 <div class="stats"><div class="wrap">
 <div><b data-t="st1b">7+ years</b><span data-t="st1">in graphic and motion design</span></div>
 <div><b data-t="st2b">Since 2021</b><span data-t="st2">game marketing at HiveLab Vina</span></div>
 <div><b data-t="st3b">Korean</b><span data-t="st3">game clients</span></div>
-</div></div>
+</div></div></section>
 
-<style>
-.sec{padding:72px 0}
-.head{display:flex;align-items:center;gap:14px;margin-bottom:10px}
-.head::before{content:"";width:12px;height:34px;background:var(--yel);flex:none}
-.head h2{font-size:clamp(28px,4vw,42px)}
-.head::after{content:"";flex:1;height:2px;background:currentColor;opacity:.14}
-.note{max-width:66ch;margin-bottom:28px;color:var(--mut)}.dark .note{color:#bbb8c2}
-.map{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
-.stage{display:block;text-decoration:none;background:var(--ink);color:#fff;border:4px solid var(--ink);box-shadow:6px 6px 0 rgba(24,23,28,.18)}
-.stage img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
-.stage div{padding:10px 12px 12px;font:700 20px/1.25 var(--px);display:flex;justify-content:space-between;gap:10px}
-.stage small{font:500 15px var(--px);color:var(--yel);white-space:nowrap}
-.stage.bonus>b{background:var(--yel);color:var(--ink)}.stage.bonus{background:var(--yel);color:var(--ink);border-color:var(--yel)}.stage.bonus small{color:var(--ink)}
-.stage:hover,.stage:focus-visible{border-color:var(--yel);transform:translate(-2px,-2px)}
-@media(max-width:860px){.map{grid-template-columns:1fr 1fr;gap:14px}.stage div{font-size:16px;flex-direction:column;gap:2px}}
-.stage>b{font-family:var(--px);display:grid;place-items:center;aspect-ratio:16/10;font-size:54px;color:var(--yel);background:#2a292f}
-.drive{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:18px;padding:40px 20px;text-align:center;text-decoration:none;border:4px solid var(--yel)}
-.drive span{font:500 clamp(24px,3.4vw,36px)/1.2 var(--px);color:var(--yel);text-decoration:underline;text-underline-offset:8px}
-.drive:hover,.drive:focus-visible{background:var(--yel);color:var(--ink)}.drive:hover span,.drive:focus-visible span{color:var(--ink)}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
-.chip{font:500 16px var(--px);padding:7px 12px;border:2px solid currentColor}
-.chip[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:var(--ink)}
-.gal{display:flex;flex-wrap:wrap;gap:16px;--h:230px}
-.gal::after{content:"";flex-grow:999999}
-.art{flex:var(--r) 1 calc(var(--r)*var(--h));min-width:0;text-align:left;display:flex;flex-direction:column;justify-content:flex-start}
-.art[hidden]{display:none}
-.art img{width:100%;height:auto;background:#8883;outline:3px solid transparent}
-.art:hover img,.art:focus-visible img{outline-color:var(--yel)}
-.art span{font-size:13px;line-height:1.4;padding-top:6px;opacity:.75}
-html[lang=vi] .art span{display:none}
-.pages{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.pages .art img{aspect-ratio:3/4;object-fit:cover;object-position:top;transition:object-position 6s linear}
-.pages .art:hover img,.pages .art:focus-visible img{object-position:bottom}
-@media(max-width:700px){.gal{--h:130px;gap:10px}.pages{grid-template-columns:1fr 1fr;gap:12px}.sec{padding:52px 0}}
-</style>
-<section class="sec about" id="about"><div class="wrap"><div class="head"><h2 data-t="ab.h">About me</h2></div>
+<section class="sec" id="about"><div class="wrap"><h2 data-t="ab.h">About me</h2>
 <div class="ab-g"><div class="ab-t">
 <p class="lead" data-t="ab.p1">I'm Vinh, a graphic designer in Hà Nội with over seven years in design. Since 2021 I've made game ads at HiveLab Vina: banners, key visuals and campaign assets for Korean clients.</p>
 <p data-t="ab.p2">I turn briefs into finished files that fit the client's brand guide, in static and motion, and use AI tools to speed up ideas and production. I also know the basics of 3D in Blender.</p>
 </div>
-<dl class="card"><div><dt data-t="ab.k1">Based in</dt><dd data-t="ab.v1">Hà Nội, Vietnam</dd></div><div><dt data-t="ab.k2">Focus</dt><dd data-t="ab.v2">Game ad banners, key visuals and motion</dd></div><div><dt data-t="ab.k3">Clients</dt><dd data-t="ab.v3">Korean game companies</dd></div><div><dt data-t="ab.k4">Way of working</dt><dd data-t="ab.v4">From brief to final file, on brand</dd></div></dl></div></div></section>
-<style>
-.about{padding-bottom:56px}
-.ab-g{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;align-items:start;margin-top:22px}
-.ab-t p{max-width:62ch;margin-bottom:14px}
-.ab-t .lead{font-size:1.2em;line-height:1.55;margin-bottom:18px}
-.card{background:var(--ink);color:#fff;border:4px solid var(--ink);box-shadow:8px 8px 0 var(--yel)}
-.card div{padding:12px 16px;border-top:2px solid var(--ink2)}.card div:first-child{border-top:0}
-.card dt{font:500 17px/1.2 var(--px);color:var(--yel);margin-bottom:2px}
-.card dd{font-size:15px;line-height:1.45}
-@media(max-width:820px){.ab-g{grid-template-columns:1fr;gap:30px}.card{margin-right:8px}.ab-t .lead{font-size:1.08em}}
-</style>
-<section class="sec" id="stages"><div class="wrap"><div class="head"><h2 data-t="sel.h">Select a stage</h2></div>
-<p class="note" data-t="sel.p">Five kinds of work. Pick one, or scroll to play them in order.</p><nav class="map" id="map" aria-label="Work categories"></nav></div></section>
-<div id="worlds"></div>
+<dl class="facts"><div><dt data-t="ab.k1">Based in</dt><dd data-t="ab.v1">Hà Nội, Vietnam</dd></div><div><dt data-t="ab.k2">Focus</dt><dd data-t="ab.v2">Game ad banners, key visuals and motion</dd></div><div><dt data-t="ab.k3">Clients</dt><dd data-t="ab.v3">Korean game companies</dd></div><div><dt data-t="ab.k4">Way of working</dt><dd data-t="ab.v4">From brief to final file, on brand</dd></div></dl></div></div></section>
 
-<style>
-.two{display:grid;grid-template-columns:1.5fr 1fr;gap:56px}
-.quest{border-left:4px solid var(--ink);padding-left:24px;margin-top:26px}
-.q{position:relative;padding-bottom:30px}
-.q::before{content:"";position:absolute;left:-34px;top:4px;width:16px;height:16px;background:var(--yel);border:3px solid var(--ink)}
-.q time{display:inline-block;background:var(--ink);color:var(--yel);font:500 15px var(--px);padding:2px 10px}
-.q h3{font-size:23px;margin:8px 0 2px}.q em{color:var(--mut);font-style:normal;font-size:14px;display:block;margin-bottom:6px}
-.q ul{padding-left:18px}.q li::marker{color:#c99500}
-.inv h3{font-size:21px;margin:26px 0 12px}
-.slots{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.slot{aspect-ratio:1;background:var(--ink);border:3px solid var(--c,var(--yel));box-shadow:3px 3px 0 var(--c,var(--yel));display:grid;place-items:center;color:var(--c,#fff);font:700 24px var(--px)}
-.sw-names{font-size:13px;color:var(--mut);margin-top:12px;line-height:1.5}
-.tags.ai li{background:var(--ink);color:#fff;padding:5px 12px 5px 10px;display:flex;align-items:center;gap:8px;border-left:6px solid var(--c)}
-.slots+p{font-size:14px;color:var(--mut);margin-top:8px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none}.tags li{background:#ffedb6;padding:3px 12px;font-size:14px}
-.over{text-align:center}
-.over h2{font-size:clamp(46px,9vw,96px);color:var(--yel)}
-.over p{margin:12px auto 26px;max-width:48ch;color:#d5d3da}
-.over .cta{justify-content:center}
-.lines{margin-top:30px;line-height:2;user-select:all}
-.lines a{color:var(--yel)}
-@media(max-width:820px){.two{grid-template-columns:1fr;gap:12px}}
-</style>
-<section class="sec" id="quest"><div class="wrap two"><div>
-<div class="head"><h2 data-t="q.h">Quest log</h2></div><div class="quest">
-<article class="q"><time data-t="q.t1">2021 – now</time><h3>HiveLab Vina</h3><em>Graphic Designer, game marketing</em><ul><li data-t="q.1a">Ad banners and key visuals for Korean clients</li><li data-t="q.1b">Game titles for domestic and global releases</li><li data-t="q.1c">Brand assets within client guidelines</li></ul></article>
-<article class="q"><time>2019 – 2020</time><h3>DS Group</h3><em>Graphic Designer</em><ul><li data-t="q.2a">Print, billboards and marketing videos</li></ul></article>
-<article class="q"><time>2018 – 2019</time><h3>500 Bros Media</h3><em data-t="q.3r">Motion and video contributor</em><ul><li data-t="q.3a">Simple animation, visual effects and subtitles</li></ul></article>
-</div></div>
-<div class="inv"><div class="head"><h2 data-t="inv.h">Inventory</h2></div>
-<h3 data-t="inv.sw">Software</h3><div class="slots"><div class="slot" style="--c:#31A8FF" title="Photoshop">Ps</div><div class="slot" style="--c:#FF9A00" title="Illustrator">Ai</div><div class="slot" style="--c:#B8A4FF" title="After Effects">Ae</div><div class="slot" style="--c:#F07CFF" title="Premiere Pro">Pr</div><div class="slot" style="--c:#EA7600" title="Blender">Bl</div></div><p class="sw-names">Photoshop · Illustrator · After Effects · Premiere Pro · Blender</p><h3 data-t="inv.ai">AI tools</h3><ul class="tags ai"><li style="--c:#8E7CFF">Midjourney</li><li style="--c:#FF5C8A">Magnific</li><li style="--c:#10A37F">ChatGPT</li></ul>
-<h3 data-t="inv.ed">Education</h3><p data-t="ed1"><b>Hanoi Vocational College of High Technology</b><br>Graphic design, Australian program, 2016–2019</p><p data-t="ed2"><b>Hanoi University of Mining and Geology</b><br>Software engineering, 2013–2016</p>
-<h3 data-t="inv.lg">Languages</h3><p data-t="lg">Vietnamese (native), English (working)</p>
+<section class="sec" id="path" style="padding-top:24px"><div class="wrap"><h2 data-t="path.h">My path</h2>
+<p class="path-lead" data-t="path.lead">Four steps, one thread: I start from the brief, keep to the client's brand, and use whatever gets a clean file out faster.</p>
+<ol class="steps">
+<li><time data-t="p1.t">2018 – 2019</time><h3 data-t="p1.h">Motion and video</h3><em>500 Bros Media</em><p data-t="p1.d">Where I started: simple animation, visual effects and subtitles. It taught me to think in sequences, not just a single frame.</p></li>
+<li><time data-t="p2.t">2019 – 2020</time><h3 data-t="p2.h">Print and billboards</h3><em>DS Group</em><p data-t="p2.d">Posters, billboards and marketing videos. Big formats and fixed sizes, where the message has to read in one glance.</p></li>
+<li><time data-t="p3.t">2021 – now</time><h3 data-t="p3.h">Game ads</h3><em>HiveLab Vina</em><p data-t="p3.d">Ad banners and key visual adaptations for Korean clients, for domestic and global releases, always inside each client's brand guide.</p></li>
+<li><time data-t="p4.t">Now</time><h3 data-t="p4.h">AI-assisted workflow</h3><em data-t="p4.c">Personal practice</em><p data-t="p4.d">I use AI to speed up ideas and production, and check every result against the brief and the original designs. The banner project below shows how.</p></li>
+</ol></div></section>
+
+
+
+<section class="sec case case-mom" id="case-mom"><div class="wrap">
+<div class="case-head"><div><h2 data-t="mom.h">Mom's Chicken</h2><p class="case-k" data-t="mom.k">Brand identity and opening campaign</p></div>
+<div class="case-p"><p data-t="mom.p1">A new restaurant for chicken, burgers and pizza needed one identity for the street and for the table. I paired a script wordmark with a rooster mark, both in one red.</p>
+<p data-t="mom.p2">The mark then travels: a round sign and a light box outside, a cup and a card on the table, and for the opening on 16 April 2020 the posters, flyer and invitation.</p>
+<p data-t="mom.p3">The campaign stays simple: red and white with a touch of gold, and a large, appetising burger as the one subject.</p></div></div>
+<div class="mom-g">
+<button type="button" class="fig a" data-w="mom" data-n="45"></button><button type="button" class="fig a" data-w="mom" data-n="47"></button><button type="button" class="fig a" data-w="mom" data-n="48"></button><button type="button" class="fig a" data-w="mom" data-n="46"></button>
+<button type="button" class="fig b" data-w="mom" data-n="50"></button><button type="button" class="fig b" data-w="mom" data-n="44"></button>
+<div class="b3"><button type="button" class="fig c" data-w="mom" data-n="49"></button>
+<ul class="sw"><li style="--c:#C72038"><i></i>#C72038</li><li style="--c:#F4F1E9"><i></i>#F4F1E9</li><li style="--c:#E0B13A"><i></i>#E0B13A</li><li style="--c:#19191B"><i></i>#19191B</li></ul></div>
 </div></div></section>
-<section class="sec dark over" id="contact"><div class="wrap"><h2 data-t="c.h">Continue?</h2>
-<p data-t="c.p">If your next campaign needs game art that gets the click, send me a message.</p>
-<div class="cta"><a class="btn" href="mailto:vinhbui110794@gmail.com" data-t="c.mail">Email me</a><button class="btn alt" id="copy" data-t="c.copy">Copy email</button><button class="btn alt" data-cv data-t="cv">View CV</button></div>
+
+<section class="sec case case-milk" id="case-milkil"><div class="wrap">
+<div class="case-head"><div><h2 data-t="milk.h">Milkil</h2><p class="case-k" data-t="milk.k">Carton packaging design</p></div>
+<div class="case-p"><p data-t="milk.p1">A milk carton has to look friendly on the shelf and still carry all its information.</p>
+<p data-t="milk.p2">The front uses a sky-blue background, soft clouds and a winged milk character beside a colourful wordmark. The side panel keeps the ingredients, QR code and notices inside cloud-shaped areas, so the small print stays clear without breaking the look.</p>
+<p data-t="milk.p3">Shown flat, as a carton mockup on a colour-block backdrop, and in hand.</p></div></div>
+<div class="milk-g">
+<button type="button" class="fig m1" data-w="milkil" data-n="52"></button><button type="button" class="fig m2" data-w="milkil" data-n="54"></button>
+<div class="dieline"><figure><button type="button" class="fig" data-w="milkil" data-n="51"></button><figcaption data-t="milk.front">Front panel</figcaption></figure><figure><button type="button" class="fig" data-w="milkil" data-n="53"></button><figcaption data-t="milk.side">Side panel</figcaption></figure></div>
+<ul class="sw"><li style="--c:#A2D9F6"><i></i>#A2D9F6</li><li style="--c:#FFFFFF"><i></i>#FFFFFF</li><li style="--c:#ECCAC6"><i></i>#ECCAC6</li><li style="--c:#F4DC9B"><i></i>#F4DC9B</li></ul>
+</div></div></section>
+
+<section class="sec dark" id="lab"><div class="wrap"><h2 data-t="lab.h">AI banner workflow</h2>
+<p class="note" data-t="lab.p">A personal practice project: one launch banner, from references to final file, produced with AI tools. I direct the AI with references and written rules, check its output against the character designs, then assemble the result in layers.</p>
+<p class="src" data-t="lab.src">Character references are taken from the <a href="https://negi-lab.com/gamewiki/SevenKnightsReBirth/index.html" target="_blank" rel="noopener">Seven Knights Re:BIRTH wiki on negi-lab.com</a>. The characters belong to their owners. This is not official or commercial work.</p>
+<div class="tabs"></div>
+<div class="lab-g"><button type="button" class="screen" aria-label="Open full size" data-ta="aria-label:full"></button><div><ol></ol><p class="lab-note" aria-live="polite"></p></div></div></div></section>
+
+
+<section class="sec" id="web"><div class="wrap"><h2 data-t="web.h">Web design</h2>
+<p class="note" data-t="web.p">Long-page layouts for Japanese websites. Open a preview to read the whole page.</p>
+<div id="web-body"></div></div></section>
+
+<section class="sec" id="work"><div class="wrap"><h2 data-t="work.h">Ad banners</h2>
+<p class="note" data-t="work.p">Ad banners and posters for Vietnamese and Japanese brands. Open any piece to view it full size.</p>
+<div class="taste"><h3 data-t="taste.h">How I judge a banner</h3><ul>
+<li><b data-t="t1.h">One clear subject</b><span data-t="t1.d">Anything decorative that pulls focus away from it gets cut.</span></li>
+<li><b data-t="t2.h">Refined detail, not heavy effects</b><span data-t="t2.d">Detail goes where it helps. Effects never carry the design.</span></li>
+<li><b data-t="t3.h">Type that supports the image</b><span data-t="t3.d">The lettering fits the theme and never overpowers the picture.</span></li>
+<li><b data-t="t4.h">Consistent light and colour</b><span data-t="t4.d">Lighting, contrast and colour stay steady across the whole piece.</span></li>
+</ul></div>
+<div id="work-body"></div></div></section>
+
+<section class="sec" id="skills" style="padding-top:24px"><div class="wrap"><h2 data-t="sk.h">Skills and tools</h2>
+<div class="sk-g">
+<div><h3 data-t="inv.sw">Software</h3><div class="slots"><div class="slot" style="--c:#31A8FF" title="Photoshop">Ps</div><div class="slot" style="--c:#FF9A00" title="Illustrator">Ai</div><div class="slot" style="--c:#B8A4FF" title="After Effects">Ae</div><div class="slot" style="--c:#F07CFF" title="Premiere Pro">Pr</div><div class="slot" style="--c:#EA7600" title="Blender">Bl</div></div><p class="sw-names">Photoshop · Illustrator · After Effects · Premiere Pro · Blender</p></div>
+<div><h3 data-t="inv.ai">AI tools</h3><ul class="tags"><li style="--c:#8E7CFF">Midjourney</li><li style="--c:#FF5C8A">Magnific</li><li style="--c:#10A37F">ChatGPT</li></ul></div>
+<div><h3 data-t="inv.ed">Education</h3><p data-t="ed1"><b>Hanoi Vocational College of High Technology</b><br>Graphic design, Australian program, 2016–2019</p><p data-t="ed2"><b>Hanoi University of Mining and Geology</b><br>Software engineering, 2013–2016</p></div>
+<div><h3 data-t="inv.lg">Languages</h3><p data-t="lg">Vietnamese (native), English (working)</p></div>
+</div></div></section>
+
+<section class="sec" id="more"><div class="wrap"><h2 data-t="more.h">More work</h2>
+<p class="note" data-t="more.p">3D practice.</p>
+<button class="pill" id="more-toggle" type="button" aria-expanded="false" aria-controls="more-body"></button>
+<div id="more-body" hidden></div></div></section>
+
+<section class="sec dark over" id="contact"><div class="wrap"><div><h2 data-t="c.h">Let's talk about your next campaign.</h2>
+<p data-t="c.p">Send me a brief, or open the full CV.</p>
+<div class="cta"><a class="pill solid" href="mailto:vinhbui110794@gmail.com" data-t="c.mail">Email me</a><button class="pill" id="copy" type="button" data-t="c.copy">Copy email</button><button class="pill" type="button" data-cv data-t="cv">View CV</button></div></div>
 <p class="lines" data-t="c.lines">vinhbui110794@gmail.com<br>+84 36 361 4301<br>Hà Nội, Vietnam</p></div></section>
-<div class="ground" aria-hidden="true"></div>
 </main>
 
-<style>
-dialog{border:4px solid var(--yel);background:var(--ink);color:#fff;width:min(1200px,96vw);max-width:96vw;height:92vh;max-height:92vh;margin:auto;padding:0}
-dialog[open]{display:flex;flex-direction:column}
-dialog::backdrop{background:rgba(10,10,14,.88)}
-.bar{display:flex;align-items:center;gap:10px;padding:10px 14px;flex:none}
-.bar b{margin-right:auto;font:500 17px/1.3 var(--px)}
-.bar button,.bar a{font:700 17px var(--px);min-width:40px;padding:6px 10px;background:var(--ink2);text-decoration:none}
-.bar button:hover,.bar a:hover{background:var(--yel);color:var(--ink)}
-.view{flex:1;min-height:0;overflow:auto;display:flex;padding:0 14px 14px}
-.view img{margin:auto;max-height:100%;object-fit:contain;min-width:0;min-height:0}
-.view.tall img{max-height:none;margin:0 auto;height:max-content;width:min(100%,1100px)}
-</style>
 <dialog id="box" aria-label="Artwork viewer" data-ta="aria-label:viewer"><div class="bar"><b></b><button data-go="-1" aria-label="Previous" data-ta="aria-label:prev">◀</button><button data-go="1" aria-label="Next" data-ta="aria-label:next">▶</button><button data-close aria-label="Close" data-ta="aria-label:close">✕</button></div><div class="view" tabindex="0"><img alt=""></div></dialog>
 <dialog id="cv" aria-label="Curriculum vitae" data-ta="aria-label:cvd"><div class="bar"><b data-t="cv.title">Curriculum vitae</b><button data-close aria-label="Close" data-ta="aria-label:close">✕</button></div><div class="view tall"><img alt="CV of Bùi Anh Vinh, one page" data-src="img/cv.webp"></div></dialog>
 <script>
-const W=[{"id": "japan", "name": "Japan clients", "cover": 57, "note": "Banners and print posters for chemistry, safety goods and software, mostly in Japanese.", "items": [{"n": 57, "t": "Spirokite: perovskite solar cell material", "g": "", "w": 1275, "h": 1800}, {"n": 56, "t": "Resin monomer THPB poster", "g": "", "w": 1275, "h": 1800}, {"n": 58, "t": "Halogenation technology poster", "g": "", "w": 1275, "h": 1800}, {"n": 35, "t": "PhytoCompo-PP: nude jelly lip", "g": "", "w": 1800, "h": 947}, {"n": 33, "t": "Helmet sticker set banner", "g": "", "w": 1000, "h": 450}, {"n": 34, "t": "Logo color editing with AI", "g": "", "w": 1000, "h": 450}]}, {"id": "commercial", "name": "Brand banners", "cover": 60, "dark": true, "note": "Social and web banners for home appliance, health and beauty brands in Vietnam.", "items": [{"n": 60, "t": "Green Daddy: calcium for children", "g": "", "w": 1800, "h": 1200}, {"n": 61, "t": "Green Daddy: immunity tips", "g": "", "w": 1800, "h": 1200}, {"n": 65, "t": "Green Daddy: spring campaign", "g": "", "w": 1800, "h": 685}, {"n": 59, "t": "Vinapharma: anti-aging", "g": "", "w": 1800, "h": 1200}, {"n": 64, "t": "Vinapharma: celery juice", "g": "", "w": 1800, "h": 1200}, {"n": 63, "t": "Green Beauty: Tet gift", "g": "", "w": 1800, "h": 1800}, {"n": 62, "t": "Vinanutrifood: hair care", "g": "", "w": 1800, "h": 666}, {"n": 32, "t": "Ancan key visual", "g": "", "w": 1280, "h": 597}, {"n": 43, "t": "Fucoidan 3000 banner", "g": "", "w": 1280, "h": 597}, {"n": 37, "t": "Forza: double infrared hob", "g": "", "w": 1800, "h": 1211}, {"n": 38, "t": "Forza: FZ-268 Lux gas stove", "g": "", "w": 1800, "h": 1211}, {"n": 40, "t": "Forza: stainless steel 304", "g": "", "w": 1800, "h": 1211}, {"n": 41, "t": "Forza: kitchen match", "g": "", "w": 1800, "h": 1800}, {"n": 39, "t": "Forza recipe: braised pork belly", "g": "", "w": 1800, "h": 1800}, {"n": 42, "t": "Forza recipe: vegetarian ribs", "g": "", "w": 1800, "h": 1800}, {"n": 36, "t": "Shower fixtures social post", "g": "", "w": 1196, "h": 1800}]}, {"id": "brand", "name": "Branding & packaging", "cover": 47, "note": "Identity and launch materials for Mom's Chicken, and carton packaging for Milkil.", "items": [{"n": 45, "t": "Mom's Chicken: logo", "g": "", "w": 1200, "h": 1200}, {"n": 47, "t": "Mom's Chicken: round sign", "g": "", "w": 1800, "h": 1200}, {"n": 48, "t": "Mom's Chicken: light box", "g": "", "w": 1800, "h": 1200}, {"n": 46, "t": "Mom's Chicken: cup and card", "g": "", "w": 1800, "h": 1200}, {"n": 50, "t": "Mom's Chicken: opening poster", "g": "", "w": 1272, "h": 1800}, {"n": 44, "t": "Mom's Chicken: flyer", "g": "", "w": 1273, "h": 1800}, {"n": 49, "t": "Mom's Chicken: invitation", "g": "", "w": 1063, "h": 591}, {"n": 52, "t": "Milkil: carton mockup", "g": "", "w": 1800, "h": 1200}, {"n": 54, "t": "Milkil: in hand", "g": "", "w": 1800, "h": 1337}, {"n": 51, "t": "Milkil: front panel", "g": "", "w": 1478, "h": 844}, {"n": 53, "t": "Milkil: side panel", "g": "", "w": 1800, "h": 1028}]}, {"id": "three", "name": "3D practice", "cover": 31, "dark": true, "note": "Basic modelling, lighting and product rendering in Blender.", "items": [{"n": 31, "t": "Winter corner shop", "g": "", "w": 694, "h": 622}, {"n": 30, "t": "Little astronaut", "g": "", "w": 1080, "h": 1080}, {"n": 29, "t": "Lip tint product render", "g": "", "w": 800, "h": 800}]}, {"id": "web", "name": "Web design", "cover": 70, "web": true, "note": "Long-page layouts for Japanese websites. Open a preview to read the whole page.", "items": [{"n": 70, "t": "Children’s school: home", "g": "", "w": 1280, "h": 4195}, {"n": 71, "t": "Steel works: top page", "g": "", "w": 1280, "h": 6809}, {"n": 66, "t": "Steel works: business", "g": "", "w": 1280, "h": 5873}, {"n": 67, "t": "Steel works: company", "g": "", "w": 1280, "h": 5659}, {"n": 68, "t": "Steel works: recruiting", "g": "", "w": 1280, "h": 3690}, {"n": 69, "t": "Steel works: project gallery", "g": "", "w": 1280, "h": 3056}]}],PDF="Bui_Anh_Vinh_CV.pdf",OWN=new Set([0, 1, 2, 3, 4, 6, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 37, 38, 40, 41, 42, 43, 47, 48, 49, 51, 52, 53, 54, 59, 62, 65]);
+const W=[{"id": "vn-health", "kind": "gal", "items": [{"n": 60, "t": "Green Daddy: calcium for children", "g": "", "w": 1800, "h": 1200, "f": 1}, {"n": 59, "t": "Vinapharma: anti-aging", "g": "", "w": 1800, "h": 1200, "f": 1}, {"n": 63, "t": "Green Beauty: Tet gift", "g": "", "w": 1800, "h": 1800, "f": 1}, {"n": 62, "t": "Vinanutrifood: hair care", "g": "", "w": 1800, "h": 666, "f": 1}, {"n": 32, "t": "Ancan key visual", "g": "", "w": 1280, "h": 597, "f": 1}, {"n": 43, "t": "Fucoidan 3000 banner", "g": "", "w": 1280, "h": 597, "f": 1}, {"n": 61, "t": "Green Daddy: immunity tips", "g": "", "w": 1800, "h": 1200, "f": 0}, {"n": 65, "t": "Green Daddy: spring campaign", "g": "", "w": 1800, "h": 685, "f": 0}, {"n": 64, "t": "Vinapharma: celery juice", "g": "", "w": 1800, "h": 1200, "f": 0}], "blk": "vn", "name": "Health and beauty"}, {"id": "vn-home", "kind": "gal", "items": [{"n": 37, "t": "Forza: double infrared hob", "g": "", "w": 1800, "h": 1211, "f": 1}, {"n": 41, "t": "Forza: kitchen match", "g": "", "w": 1800, "h": 1800, "f": 1}, {"n": 39, "t": "Forza recipe: braised pork belly", "g": "", "w": 1800, "h": 1800, "f": 1}, {"n": 38, "t": "Forza: FZ-268 Lux gas stove", "g": "", "w": 1800, "h": 1211, "f": 0}, {"n": 40, "t": "Forza: stainless steel 304", "g": "", "w": 1800, "h": 1211, "f": 0}, {"n": 42, "t": "Forza recipe: vegetarian ribs", "g": "", "w": 1800, "h": 1800, "f": 0}, {"n": 36, "t": "Shower fixtures social post", "g": "", "w": 1196, "h": 1800, "f": 0}], "blk": "vn", "name": "Home appliances"}, {"id": "jp", "kind": "gal", "items": [{"n": 57, "t": "Spirokite: perovskite solar cell material", "g": "", "w": 1275, "h": 1800, "f": 1}, {"n": 35, "t": "PhytoCompo-PP: nude jelly lip", "g": "", "w": 1800, "h": 947, "f": 1}, {"n": 33, "t": "Helmet sticker set banner", "g": "", "w": 1000, "h": 450, "f": 1}, {"n": 56, "t": "Resin monomer THPB poster", "g": "", "w": 1275, "h": 1800, "f": 1}, {"n": 58, "t": "Halogenation technology poster", "g": "", "w": 1275, "h": 1800, "f": 0}, {"n": 34, "t": "Logo color editing with AI", "g": "", "w": 1000, "h": 450, "f": 0}], "blk": "jp"}, {"id": "mom", "kind": "case", "items": [{"n": 45, "t": "Mom's Chicken: logo", "g": "", "w": 1200, "h": 1200}, {"n": 47, "t": "Mom's Chicken: round sign", "g": "", "w": 1800, "h": 1200}, {"n": 48, "t": "Mom's Chicken: light box", "g": "", "w": 1800, "h": 1200}, {"n": 46, "t": "Mom's Chicken: cup and card", "g": "", "w": 1800, "h": 1200}, {"n": 50, "t": "Mom's Chicken: opening poster", "g": "", "w": 1272, "h": 1800}, {"n": 44, "t": "Mom's Chicken: flyer", "g": "", "w": 1273, "h": 1800}, {"n": 49, "t": "Mom's Chicken: invitation", "g": "", "w": 1063, "h": 591}]}, {"id": "milkil", "kind": "case", "items": [{"n": 52, "t": "Milkil: carton mockup", "g": "", "w": 1800, "h": 1200}, {"n": 54, "t": "Milkil: in hand", "g": "", "w": 1800, "h": 1337}, {"n": 51, "t": "Milkil: front panel", "g": "", "w": 1478, "h": 844}, {"n": 53, "t": "Milkil: side panel", "g": "", "w": 1800, "h": 1028}]}, {"id": "web", "name": "Web design", "cover": 70, "web": true, "note": "Long-page layouts for Japanese websites. Open a preview to read the whole page.", "items": [{"n": 70, "t": "Children’s school: home", "g": "", "w": 1280, "h": 4195}, {"n": 71, "t": "Steel works: top page", "g": "", "w": 1280, "h": 6809}, {"n": 66, "t": "Steel works: business", "g": "", "w": 1280, "h": 5873}, {"n": 67, "t": "Steel works: company", "g": "", "w": 1280, "h": 5659}, {"n": 68, "t": "Steel works: recruiting", "g": "", "w": 1280, "h": 3690}, {"n": 69, "t": "Steel works: project gallery", "g": "", "w": 1280, "h": 3056}], "kind": "gal"}, {"id": "three", "name": "3D practice", "cover": 31, "dark": true, "note": "Basic modelling, lighting and product rendering in Blender.", "items": [{"n": 31, "t": "Winter corner shop", "g": "", "w": 694, "h": 622}, {"n": 30, "t": "Little astronaut", "g": "", "w": 1080, "h": 1080}, {"n": 29, "t": "Lip tint product render", "g": "", "w": 800, "h": 800}], "kind": "gal"}],PDF="Bui_Anh_Vinh_CV.pdf",OWN=new Set([0, 1, 2, 3, 4, 6, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 37, 38, 40, 41, 42, 43, 47, 48, 49, 51, 52, 53, 54, 59, 62, 65]);
 const th=n=>`${OWN.has(n)?'img':'t'}/${n}.webp`;
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const el=(t,p,props)=>{const e=Object.assign(document.createElement(t),props||{});p&&p.append(e);return e};
 const box=$('#box'),bimg=$('img',box);let list=[],at=0,web=false;
 let LANG='en';
-const VS={"n.about": "Giới thiệu", "n.stages": "Màn chơi", "n.lab": "Quy trình AI", "n.quest": "Kinh nghiệm", "n.contact": "Liên hệ", "cv": "Xem CV", "hero.p": "Mình làm banner và motion cho quảng cáo game: từ ý tưởng đến file bàn giao, nhanh và đúng brief.", "hero.start": "▶ Bắt đầu", "hero.hire": "Liên hệ mình", "st1b": "7+ năm", "st1": "làm thiết kế đồ họa và motion", "st2b": "Từ 2021", "st2": "làm game marketing tại HiveLab Vina", "st3b": "Hàn Quốc", "st3": "khách hàng game", "ab.h": "Giới thiệu", "ab.p1": "Mình là Vinh, designer đồ họa ở Hà Nội, hơn 7 năm làm thiết kế. Từ 2021, mình làm quảng cáo game tại HiveLab Vina: banner, key visual và ấn phẩm chiến dịch cho khách hàng Hàn Quốc.", "ab.p2": "Mình nhận brief và làm ra file hoàn chỉnh đúng brand guideline, từ banner tĩnh đến motion, có dùng AI để lên ý tưởng và sản xuất nhanh hơn. Mình cũng biết cơ bản về 3D trên Blender.", "ab.k1": "Địa điểm", "ab.v1": "Hà Nội, Việt Nam", "ab.k2": "Chuyên về", "ab.v2": "Banner quảng cáo game, key visual và motion", "ab.k3": "Khách hàng", "ab.v3": "Các công ty game Hàn Quốc", "ab.k4": "Cách làm việc", "ab.v4": "Từ brief đến file cuối, đúng brand guideline", "sel.h": "Chọn màn chơi", "sel.p": "Có năm nhóm dự án. Bấm vào nhóm bạn muốn xem, hoặc cuộn xuống để xem lần lượt.", "q.h": "Nhật ký nhiệm vụ", "q.t1": "2021 – nay", "q.1a": "Làm banner quảng cáo và key visual cho khách hàng Hàn Quốc", "q.1b": "Tham gia các game phát hành trong nước và quốc tế", "q.1c": "Làm tài nguyên thương hiệu đúng theo guideline của khách", "q.2a": "Thiết kế ấn phẩm in, billboard và video marketing", "q.3r": "Cộng tác viên mảng motion và video", "q.3a": "Làm hoạt ảnh đơn giản, hiệu ứng hình ảnh và phụ đề", "inv.h": "Hành trang", "inv.sw": "Phần mềm", "inv.ai": "Công cụ AI", "inv.ed": "Học vấn", "inv.lg": "Ngôn ngữ", "ed1": "<b>Cao đẳng nghề Công nghệ cao Hà Nội</b><br>Thiết kế đồ họa theo chương trình Úc, 2016–2019", "ed2": "<b>Đại học Mỏ - Địa chất Hà Nội</b><br>Công nghệ phần mềm, 2013–2016", "lg": "Tiếng Việt (mẹ đẻ), tiếng Anh (dùng được trong công việc)", "c.h": "Chơi tiếp?", "c.p": "Chiến dịch tới của bạn cần banner game thật thu hút? Nhắn cho mình nhé.", "c.mail": "Gửi email", "c.copy": "Sao chép email", "c.lines": "vinhbui110794@gmail.com<br>+84 36 361 4301<br>Hà Nội, Việt Nam", "cv.title": "CV của Bùi Anh Vinh", "lab.h": "Màn thưởng: làm banner với AI", "lab.p": "Đây là dự án mình tự làm để luyện tay: một banner ra mắt game, đi từ ảnh tham khảo đến file cuối, hoàn toàn bằng công cụ AI. Mình đưa cho AI ảnh tham khảo và các quy tắc viết sẵn, kiểm tra kết quả với thiết kế nhân vật gốc, rồi ghép lại theo từng layer.", "lab.src": "Ảnh nhân vật lấy từ <a href=\"https://negi-lab.com/gamewiki/SevenKnightsReBirth/index.html\" target=\"_blank\" rel=\"noopener\">wiki Seven Knights Re:BIRTH trên negi-lab.com</a>. Nhân vật thuộc quyền sở hữu của chủ game; đây không phải sản phẩm chính thức hay thương mại."},VA={"lang": "Ngôn ngữ", "photo": "Chân dung Bùi Anh Vinh", "viewer": "Xem ảnh tác phẩm", "prev": "Ảnh trước", "next": "Ảnh sau", "close": "Đóng", "cvd": "CV", "full": "Xem ảnh cỡ lớn"},VX={"Japan clients": "Khách hàng Nhật Bản", "Brand banners": "Banner thương hiệu", "Branding & packaging": "Nhận diện và bao bì", "3D practice": "Thực hành 3D", "Web design": "Thiết kế web", "Banners and print posters for chemistry, safety goods and software, mostly in Japanese.": "Banner và poster in cho ngành hóa chất, đồ bảo hộ và phần mềm, phần lớn bằng tiếng Nhật.", "Social and web banners for home appliance, health and beauty brands in Vietnam.": "Banner mạng xã hội và web cho các thương hiệu gia dụng, sức khỏe và làm đẹp tại Việt Nam.", "Identity and launch materials for Mom's Chicken, and carton packaging for Milkil.": "Bộ nhận diện và ấn phẩm khai trương cho Mom's Chicken, cùng bao bì hộp giấy cho Milkil.", "Basic modelling, lighting and product rendering in Blender.": "Dựng mô hình, lên ánh sáng và render sản phẩm cơ bản bằng Blender.", "Long-page layouts for Japanese websites. Open a preview to read the whole page.": "Layout trang dài cho website Nhật Bản. Mở xem trước để đọc cả trang.", "Spirokite: perovskite solar cell material": "Spirokite: vật liệu pin mặt trời perovskite", "Resin monomer THPB poster": "Poster monomer nhựa THPB", "Halogenation technology poster": "Poster công nghệ halogen hóa", "PhytoCompo-PP: nude jelly lip": "PhytoCompo-PP: son thạch màu nude", "Helmet sticker set banner": "Banner bộ sticker mũ bảo hộ", "Logo color editing with AI": "Chỉnh màu logo bằng AI", "Green Daddy: calcium for children": "Green Daddy: canxi cho bé", "Green Daddy: immunity tips": "Green Daddy: mẹo tăng đề kháng", "Green Daddy: spring campaign": "Green Daddy: chiến dịch mùa xuân", "Vinapharma: anti-aging": "Vinapharma: chống lão hóa", "Vinapharma: celery juice": "Vinapharma: nước ép cần tây", "Green Beauty: Tet gift": "Green Beauty: quà Tết", "Vinanutrifood: hair care": "Vinanutrifood: chăm sóc tóc", "Ancan key visual": "Key visual Ancan", "Fucoidan 3000 banner": "Banner Fucoidan 3000", "Forza: double infrared hob": "Forza: bếp hồng ngoại đôi", "Forza: FZ-268 Lux gas stove": "Forza: bếp gas FZ-268 Lux", "Forza: stainless steel 304": "Forza: inox 304", "Forza: kitchen match": "Forza: bộ bếp đồng bộ", "Forza recipe: braised pork belly": "Công thức Forza: thịt ba chỉ kho", "Forza recipe: vegetarian ribs": "Công thức Forza: sườn chay", "Shower fixtures social post": "Bài đăng mạng xã hội: sen vòi tắm", "Mom's Chicken: logo": "Mom's Chicken: logo", "Mom's Chicken: round sign": "Mom's Chicken: biển tròn", "Mom's Chicken: light box": "Mom's Chicken: hộp đèn", "Mom's Chicken: cup and card": "Mom's Chicken: ly và thẻ", "Mom's Chicken: opening poster": "Mom's Chicken: poster khai trương", "Mom's Chicken: flyer": "Mom's Chicken: tờ rơi", "Mom's Chicken: invitation": "Mom's Chicken: thiệp mời", "Milkil: carton mockup": "Milkil: mockup hộp giấy", "Milkil: in hand": "Milkil: cầm trên tay", "Milkil: front panel": "Milkil: mặt trước", "Milkil: side panel": "Milkil: mặt hông", "Winter corner shop": "Cửa hàng góc phố mùa đông", "Little astronaut": "Phi hành gia nhí", "Lip tint product render": "Render sản phẩm son tint", "Children’s school: home": "Trường học cho trẻ em: trang chủ", "Steel works: top page": "Xưởng thép: trang chủ", "Steel works: business": "Xưởng thép: lĩnh vực hoạt động", "Steel works: company": "Xưởng thép: giới thiệu công ty", "Steel works: recruiting": "Xưởng thép: tuyển dụng", "Steel works: project gallery": "Xưởng thép: thư viện dự án"};
+const VS={"n.about": "Giới thiệu", "n.stages": "Màn chơi", "n.lab": "Quy trình AI", "n.quest": "Kinh nghiệm", "n.contact": "Liên hệ", "cv": "Xem CV", "hero.p": "Mình làm banner và motion cho quảng cáo game: từ ý tưởng đến file bàn giao, nhanh và đúng brief.", "hero.start": "▶ Bắt đầu", "hero.hire": "Liên hệ mình", "st1b": "7+ năm", "st1": "làm thiết kế đồ họa và motion", "st2b": "Từ 2021", "st2": "làm game marketing tại HiveLab Vina", "st3b": "Hàn Quốc", "st3": "khách hàng game", "ab.h": "Giới thiệu", "ab.p1": "Mình là Vinh, designer đồ họa ở Hà Nội, hơn 7 năm làm thiết kế. Từ 2021, mình làm quảng cáo game tại HiveLab Vina: banner, key visual và ấn phẩm chiến dịch cho khách hàng Hàn Quốc.", "ab.p2": "Mình nhận brief và làm ra file hoàn chỉnh đúng brand guideline, từ banner tĩnh đến motion, có dùng AI để lên ý tưởng và sản xuất nhanh hơn. Mình cũng biết cơ bản về 3D trên Blender.", "ab.k1": "Địa điểm", "ab.v1": "Hà Nội, Việt Nam", "ab.k2": "Chuyên về", "ab.v2": "Banner quảng cáo game, key visual và motion", "ab.k3": "Khách hàng", "ab.v3": "Các công ty game Hàn Quốc", "ab.k4": "Cách làm việc", "ab.v4": "Từ brief đến file cuối, đúng brand guideline", "sel.h": "Chọn màn chơi", "sel.p": "Có năm nhóm dự án. Bấm vào nhóm bạn muốn xem, hoặc cuộn xuống để xem lần lượt.", "q.h": "Nhật ký nhiệm vụ", "q.t1": "2021 – nay", "q.1a": "Làm banner quảng cáo và key visual cho khách hàng Hàn Quốc", "q.1b": "Tham gia các game phát hành trong nước và quốc tế", "q.1c": "Làm tài nguyên thương hiệu đúng theo guideline của khách", "q.2a": "Thiết kế ấn phẩm in, billboard và video marketing", "q.3r": "Cộng tác viên mảng motion và video", "q.3a": "Làm hoạt ảnh đơn giản, hiệu ứng hình ảnh và phụ đề", "inv.h": "Hành trang", "inv.sw": "Phần mềm", "inv.ai": "Công cụ AI", "inv.ed": "Học vấn", "inv.lg": "Ngôn ngữ", "ed1": "<b>Cao đẳng nghề Công nghệ cao Hà Nội</b><br>Thiết kế đồ họa theo chương trình Úc, 2016–2019", "ed2": "<b>Đại học Mỏ - Địa chất Hà Nội</b><br>Công nghệ phần mềm, 2013–2016", "lg": "Tiếng Việt (mẹ đẻ), tiếng Anh (dùng được trong công việc)", "c.h": "Cùng làm chiến dịch tiếp theo nhé.", "c.p": "Gửi mình brief, hoặc xem CV đầy đủ.", "c.mail": "Gửi email", "c.copy": "Sao chép email", "c.lines": "vinhbui110794@gmail.com<br>+84 36 361 4301<br>Hà Nội, Việt Nam", "cv.title": "CV của Bùi Anh Vinh", "lab.h": "Quy trình làm banner với AI", "lab.p": "Đây là dự án mình tự làm để luyện tay: một banner ra mắt game, đi từ ảnh tham khảo đến file cuối, hoàn toàn bằng công cụ AI. Mình đưa cho AI ảnh tham khảo và các quy tắc viết sẵn, kiểm tra kết quả với thiết kế nhân vật gốc, rồi ghép lại theo từng layer.", "lab.src": "Ảnh nhân vật lấy từ <a href=\"https://negi-lab.com/gamewiki/SevenKnightsReBirth/index.html\" target=\"_blank\" rel=\"noopener\">wiki Seven Knights Re:BIRTH trên negi-lab.com</a>. Nhân vật thuộc quyền sở hữu của chủ game; đây không phải sản phẩm chính thức hay thương mại.", "n.work": "Banner", "n.exp": "Kinh nghiệm", "hero.work": "Xem tác phẩm", "work.h": "Banner quảng cáo", "work.p": "Banner quảng cáo và poster cho các thương hiệu Việt Nam và Nhật Bản. Bấm vào từng bài để xem cỡ lớn.", "more.h": "Dự án khác", "more.p": "Bài tập 3D.", "exp.h": "Kinh nghiệm", "sk.h": "Kỹ năng và công cụ", "n.path": "Hành trình", "path.h": "Hành trình", "path.lead": "Bốn chặng, một mạch xuyên suốt: mình luôn bắt đầu từ brief, giữ đúng thương hiệu của khách, và dùng công cụ nào giúp ra file sạch nhanh hơn.", "p1.t": "2018 – 2019", "p1.h": "Motion và video", "p1.d": "Nơi mình bắt đầu: hoạt ảnh đơn giản, hiệu ứng hình ảnh và phụ đề. Chặng này giúp mình quen nghĩ theo chuỗi hình, chứ không chỉ một khung hình.", "p2.t": "2019 – 2020", "p2.h": "In ấn và billboard", "p2.d": "Poster, billboard và video marketing. Khổ lớn, kích thước cố định: thông điệp phải đọc được ngay trong một cái nhìn.", "p3.t": "2021 – nay", "p3.h": "Quảng cáo game", "p3.d": "Banner quảng cáo và key visual cho khách hàng Hàn Quốc, cho các bản phát hành trong nước và quốc tế, luôn nằm trong brand guideline của khách.", "p4.t": "Hiện nay", "p4.h": "Quy trình có AI", "p4.c": "Thực hành cá nhân", "p4.d": "Mình dùng AI để lên ý tưởng và sản xuất nhanh hơn, nhưng kết quả nào cũng được đối chiếu lại với brief và thiết kế gốc. Dự án banner bên dưới cho thấy cách mình làm.", "n.cases": "Dự án", "taste.h": "Mình đánh giá một banner thế nào", "t1.h": "Một chủ thể rõ ràng", "t1.d": "Chi tiết trang trí nào làm lệch sự chú ý khỏi chủ thể thì mình bỏ.", "t2.h": "Chi tiết tinh tế, không lạm dụng hiệu ứng", "t2.d": "Chi tiết đặt đúng chỗ cần. Hiệu ứng không được gánh thay thiết kế.", "t3.h": "Chữ phục vụ hình ảnh", "t3.d": "Kiểu chữ hợp chủ đề và không lấn át bức hình.", "t4.h": "Ánh sáng và màu sắc nhất quán", "t4.d": "Ánh sáng, độ tương phản và màu sắc thống nhất trong cả bài.", "mom.h": "Mom's Chicken", "mom.k": "Nhận diện thương hiệu và chiến dịch khai trương", "mom.p1": "Một nhà hàng mới bán gà, burger và pizza cần một bộ nhận diện dùng được cả ngoài phố lẫn trên bàn ăn. Mình kết hợp chữ script với biểu tượng con gà trống, cùng một tông đỏ.", "mom.p2": "Biểu tượng sau đó đi qua nhiều điểm chạm: biển tròn và hộp đèn ngoài cửa, ly và thẻ trên bàn, rồi poster, tờ rơi và thiệp mời cho buổi khai trương ngày 16/04/2020.", "mom.p3": "Chiến dịch giữ đơn giản: đỏ và trắng, thêm chút vàng, và chủ thể duy nhất là chiếc burger chụp lớn, nhìn là thấy ngon.", "milk.h": "Milkil", "milk.k": "Thiết kế bao bì hộp giấy", "milk.p1": "Một hộp sữa phải trông thân thiện trên kệ nhưng vẫn chứa đủ thông tin.", "milk.p2": "Mặt trước dùng nền xanh da trời, những đám mây mềm và một nhân vật sữa có cánh bên cạnh logo nhiều màu. Mặt hông đặt thành phần, mã QR và các lưu ý trong những khoảng hình mây, để chữ nhỏ vẫn rõ mà không phá bố cục chung.", "milk.p3": "Trình bày ở dạng phẳng, mockup hộp trên nền khối màu, và cầm trên tay.", "milk.front": "Mặt trước", "milk.side": "Mặt hông", "n.web": "Web", "web.h": "Thiết kế web", "web.p": "Layout trang dài cho website Nhật Bản. Mở xem trước để đọc cả trang."},VA={"lang": "Ngôn ngữ", "photo": "Chân dung Bùi Anh Vinh", "viewer": "Xem ảnh tác phẩm", "prev": "Ảnh trước", "next": "Ảnh sau", "close": "Đóng", "cvd": "CV", "full": "Xem ảnh cỡ lớn"},VX={"Japan clients": "Khách hàng Nhật Bản", "Brand banners": "Banner thương hiệu", "Branding & packaging": "Nhận diện và bao bì", "3D practice": "Thực hành 3D", "Web design": "Thiết kế web", "Banners and print posters for chemistry, safety goods and software, mostly in Japanese.": "Banner và poster in cho ngành hóa chất, đồ bảo hộ và phần mềm, phần lớn bằng tiếng Nhật.", "Social and web banners for home appliance, health and beauty brands in Vietnam.": "Banner mạng xã hội và web cho các thương hiệu gia dụng, sức khỏe và làm đẹp tại Việt Nam.", "Identity and launch materials for Mom's Chicken, and carton packaging for Milkil.": "Bộ nhận diện và ấn phẩm khai trương cho Mom's Chicken, cùng bao bì hộp giấy cho Milkil.", "Basic modelling, lighting and product rendering in Blender.": "Dựng mô hình, lên ánh sáng và render sản phẩm cơ bản bằng Blender.", "Long-page layouts for Japanese websites. Open a preview to read the whole page.": "Layout trang dài cho website Nhật Bản. Mở xem trước để đọc cả trang.", "Spirokite: perovskite solar cell material": "Spirokite: vật liệu pin mặt trời perovskite", "Resin monomer THPB poster": "Poster monomer nhựa THPB", "Halogenation technology poster": "Poster công nghệ halogen hóa", "PhytoCompo-PP: nude jelly lip": "PhytoCompo-PP: son thạch màu nude", "Helmet sticker set banner": "Banner bộ sticker mũ bảo hộ", "Logo color editing with AI": "Chỉnh màu logo bằng AI", "Green Daddy: calcium for children": "Green Daddy: canxi cho bé", "Green Daddy: immunity tips": "Green Daddy: mẹo tăng đề kháng", "Green Daddy: spring campaign": "Green Daddy: chiến dịch mùa xuân", "Vinapharma: anti-aging": "Vinapharma: chống lão hóa", "Vinapharma: celery juice": "Vinapharma: nước ép cần tây", "Green Beauty: Tet gift": "Green Beauty: quà Tết", "Vinanutrifood: hair care": "Vinanutrifood: chăm sóc tóc", "Ancan key visual": "Key visual Ancan", "Fucoidan 3000 banner": "Banner Fucoidan 3000", "Forza: double infrared hob": "Forza: bếp hồng ngoại đôi", "Forza: FZ-268 Lux gas stove": "Forza: bếp gas FZ-268 Lux", "Forza: stainless steel 304": "Forza: inox 304", "Forza: kitchen match": "Forza: bộ bếp đồng bộ", "Forza recipe: braised pork belly": "Công thức Forza: thịt ba chỉ kho", "Forza recipe: vegetarian ribs": "Công thức Forza: sườn chay", "Shower fixtures social post": "Bài đăng mạng xã hội: sen vòi tắm", "Mom's Chicken: logo": "Mom's Chicken: logo", "Mom's Chicken: round sign": "Mom's Chicken: biển tròn", "Mom's Chicken: light box": "Mom's Chicken: hộp đèn", "Mom's Chicken: cup and card": "Mom's Chicken: ly và thẻ", "Mom's Chicken: opening poster": "Mom's Chicken: poster khai trương", "Mom's Chicken: flyer": "Mom's Chicken: tờ rơi", "Mom's Chicken: invitation": "Mom's Chicken: thiệp mời", "Milkil: carton mockup": "Milkil: mockup hộp giấy", "Milkil: in hand": "Milkil: cầm trên tay", "Milkil: front panel": "Milkil: mặt trước", "Milkil: side panel": "Milkil: mặt hông", "Winter corner shop": "Cửa hàng góc phố mùa đông", "Little astronaut": "Phi hành gia nhí", "Lip tint product render": "Render sản phẩm son tint", "Children’s school: home": "Trường học cho trẻ em: trang chủ", "Steel works: top page": "Xưởng thép: trang chủ", "Steel works: business": "Xưởng thép: lĩnh vực hoạt động", "Steel works: company": "Xưởng thép: giới thiệu công ty", "Steel works: recruiting": "Xưởng thép: tuyển dụng", "Steel works: project gallery": "Xưởng thép: thư viện dự án", "Vietnam brands": "Thương hiệu Việt Nam", "Health and beauty": "Sức khỏe và làm đẹp", "Home appliances": "Đồ gia dụng", "Product-led banners: one clear product, a clean scene, short copy.": "Banner xoay quanh sản phẩm: một sản phẩm rõ ràng, bối cảnh gọn, ít chữ.", "Technical posters and banners with dense information, laid out so the key message still reads first.": "Poster và banner kỹ thuật nhiều thông tin, sắp xếp để thông điệp chính vẫn đọc được trước.", "Japanese clients": "Khách hàng Nhật Bản", "Vietnam clients": "Khách hàng Việt Nam"};
 const L=x=>LANG==='vi'&&VX[x]||x;
 function applyStatic(){
   document.documentElement.lang=LANG;
@@ -236,30 +361,47 @@ function pickLang(){
 $$('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang,true));
 
 function show(i){at=(i+list.length)%list.length;const a=list[at];bimg.src=`img/${a.n}.webp`;bimg.alt=L(a.t);$('b',box).textContent=`${L(a.t)} (${at+1}/${list.length})`;$('.view',box).classList.toggle('tall',web);$('.view',box).scrollTop=0}
+const LAYS=[];let lastN=0;addEventListener('resize',()=>{const n=innerWidth<=1000?2:3;if(n!==lastN){lastN=n;LAYS.forEach(f=>f())}});
+function fillCase(w){
+  $$(`.fig[data-w="${w.id}"]`).forEach(b=>{const a=w.items.find(i=>i.n==b.dataset.n);if(!a)return;b.replaceChildren();
+    el('img',b,{src:(w.id==='milkil'&&(a.n==51||a.n==53))?`img/${a.n}c.webp`:th(a.n),alt:L(a.t),loading:'lazy'});
+    b.onclick=()=>{list=w.items;web=false;show(w.items.indexOf(a));box.showModal()}})}
+const BLK={vn:['Vietnam clients','Product-led banners: one clear product, a clean scene, short copy.'],jp:['Japanese clients','Technical posters and banners with dense information, laid out so the key message still reads first.']};
 function renderWorlds(){
-$('#map').replaceChildren();$$('#worlds>.wsec').forEach(x=>x.remove());
-W.forEach((w,wi)=>{
-  const s=el('a',$('#map'),{className:'stage',href:'#'+w.id});
-  if(w.link)el('b',s,{textContent:'▶'});else el('img',s,{src:th(w.cover),alt:''});
-  const d=el('div',s);el('span',d,{textContent:`${wi+1}. ${L(w.name)}`});el('small',d,{textContent:w.link?'View on Drive':LANG==='vi'?`${w.items.length} bài`:`${w.items.length} works`});
-  const sec=el('section',$('#worlds'),{className:'sec wsec'+(w.dark?' dark':''),id:w.id}),c=el('div',sec,{className:'wrap'});
-  el('h2',el('div',c,{className:'head'}),{textContent:(LANG==='vi'?`Màn ${wi+1}: `:`Stage ${wi+1}: `)+L(w.name)});
-  if(w.note)el('p',c,{className:'note',textContent:L(w.note)});
-  let chips;
-  if(w.link){const l=el('a',c,{className:'drive',href:w.link,target:'_blank',rel:'noopener'});el('span',l,{textContent:'Click here to view the banners'});el('small',l,{textContent:'Opens on Google Drive in a new tab'});return}
-  if(w.tags)chips=el('div',c,{className:'chips'});
+const host=$('#work-body'),more=$('#more-body'),webh=$('#web-body');host.replaceChildren();more.replaceChildren();webh.replaceChildren();
+LAYS.length=0;const vi=LANG==='vi',cnt=n=>vi?`${n} bài`:`${n} works`;let extra=0,lastBlk='';
+W.forEach(w=>{
+  if(w.kind==='case'){fillCase(w);return}
+  let c;
+  if(w.blk){
+    if(w.blk!==lastBlk){lastBlk=w.blk;const hd=el('div',host,{className:'blk'});el('h3',hd,{textContent:L(BLK[w.blk][0])});el('p',hd,{className:'note',textContent:L(BLK[w.blk][1])})}
+    c=el('div',host,{className:'grp'});if(w.name)el('h4',c,{textContent:L(w.name)});
+  }else{
+    if(w.web)c=el('div',webh,{className:'grp'});else{extra+=w.items.length;c=el('div',more,{className:'sub',id:w.id});const hh=el('div',c,{className:'subh'});el('h3',hh,{textContent:L(w.name)});el('span',hh,{textContent:cnt(w.items.length)});if(w.note)el('p',c,{className:'note',textContent:L(w.note)})}}
+  let all=false,tog=null;
   const g=el('div',c,{className:w.web?'pages':'gal'});
   const btns=w.items.map(a=>{
     const b=el('button',g,{className:'art',type:'button'});b.style.setProperty('--r',a.w/a.h);
-    el('img',b,{src:th(a.n),alt:L(a.t),loading:'lazy',width:a.w,height:a.h});el('span',b,{textContent:L(a.t)});
+    el('img',b,{src:th(a.n),alt:L(a.t),loading:'lazy',width:a.w,height:a.h});
     b.onclick=()=>{list=w.items.filter((_,i)=>!btns[i].hidden);web=!!w.web;show(list.indexOf(a));box.showModal()};
     return b});
-  if(chips)[['',LANG==='vi'?'Tất cả':'All'],...w.tags].forEach(([k,n])=>{
-    const c=el('button',chips,{className:'chip',type:'button',textContent:n});c.setAttribute('aria-pressed',!k);
-    c.onclick=()=>{$$('.chip',chips).forEach(x=>x.setAttribute('aria-pressed',x===c));w.items.forEach((a,i)=>btns[i].hidden=!!k&&a.g!==k)}});
+  const feat=w.items.some(a=>a.f),rest=w.items.filter(a=>!a.f).length;
+  const layout=()=>{if(w.web)return;const n=innerWidth<=1000?2:3;g.replaceChildren();const cs=Array.from({length:n},()=>el('div',g,{className:'col'})),hs=new Array(n).fill(0);
+    btns.forEach((b,i)=>{if(b.hidden){cs[0].append(b);return}const j=hs.indexOf(Math.min(...hs));cs[j].append(b);hs[j]+=w.items[i].h/w.items[i].w})};
+  LAYS.push(layout);
+  const sync=()=>{w.items.forEach((a,i)=>btns[i].hidden=feat&&!all&&!a.f);layout();if(tog){tog.textContent=all?(vi?'Thu gọn':'Show fewer'):(vi?`Xem thêm ${rest} bài`:`See ${rest} more`);tog.setAttribute('aria-expanded',all)}};
+  if(feat&&rest){tog=el('button',el('div',c,{className:'gal-more'}),{className:'pill',type:'button'});tog.onclick=()=>{all=!all;sync()}}
+  sync();
 });
-if(window.labTile)labTile();
+const mt=$('#more-toggle'),open=!more.hidden;
+mt.textContent=open?(vi?'Ẩn bớt':'Hide'):(vi?`Xem thêm: thực hành 3D (${extra} bài)`:`Show 3D practice (${extra} works)`);
+mt.setAttribute('aria-expanded',open);
 }
+$('#more-toggle').onclick=()=>{const m=$('#more-body');m.hidden=!m.hidden;renderWorlds()};
+/* scroll-spy for the nav */
+(()=>{const links=$$('.hud nav a'),map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.removeAttribute('aria-current'));const a=map.get(e.target.id);if(a)a.setAttribute('aria-current','true')}}),{rootMargin:'-45% 0px -50% 0px'});
+ map.set('case-milkil',map.get('case-mom'));map.forEach((_,id)=>{const s=document.getElementById(id);if(s)io.observe(s)})})();
 $$('[data-go]').forEach(b=>b.onclick=()=>show(at+ +b.dataset.go));
 $$('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
 $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
@@ -272,38 +414,12 @@ function cvLang(){const vi=LANG==='vi',i=$('img',cv);i.dataset.src=vi?'img/cv-vi
  if(pdfA){pdfA.href=vi?PDF.replace('.pdf','_VI.pdf'):PDF;pdfA.textContent=vi?'Tải PDF':'Download PDF'}}
 $$('[data-cv]').forEach(b=>b.onclick=()=>{const i=$('img',cv);i.src=i.dataset.src;cv.showModal()});
 $('#copy').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('vinhbui110794@gmail.com');b.textContent=LANG==='vi'?'Đã sao chép':'Copied'}catch{b.textContent=LANG==='vi'?'Bôi đen địa chỉ bên dưới để chép':'Select the address below'}};
-/* running pixel hero on the XP bar */
-const sc=$('.xp canvas'),cx=sc.getContext('2d'),bar=$('.xp i');
-const F=[['..kkkk..','..kfff..','..ffff..','.kyyyk..','.fkyykf.','..kkkk..','..k..k..','.kk..kk.'],['..kkkk..','..kfff..','..ffff..','..yyyk..','..fyyf..','..kkkk..','...kk...','...kkk..']];
-const C={k:'#4b4956',f:'#f0b98d',y:'#ffc21e'};
-function draw(f){cx.clearRect(0,0,8,8);F[f].forEach((r,y)=>[...r].forEach((c,x)=>{if(C[c]){cx.fillStyle=C[c];cx.fillRect(x,y,1,1)}}))}
-function scroll(){const m=document.documentElement.scrollHeight-innerHeight,p=m>0?Math.min(1,scrollY/m):0;bar.style.width=p*100+'%';sc.style.opacity=p>.01?1:0;sc.style.left=`calc(${p*100}% - ${p*24}px)`;draw(Math.floor(scrollY/40)%2)}
-addEventListener('scroll',scroll,{passive:true});draw(0);
 /* portrait resolves from pixels once */
 const ph=$('.photo img');
 function reveal(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=el('canvas',$('.photo')),g=c.getContext('2d'),steps=[10,16,26,42,70,120];let i=0;
  (function n(){if(i>=steps.length){c.remove();return}c.width=steps[i];c.height=Math.round(steps[i]*337/310);g.drawImage(ph,0,0,c.width,c.height);i++;setTimeout(n,170)})()}
 ph.complete?reveal():ph.onload=reveal;
 </script>
-<style>
-.src{max-width:66ch;margin:-14px 0 24px;border-left:4px solid var(--yel);padding-left:14px;font-size:14px}.src a{font-weight:700;text-underline-offset:3px}
-.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
-.lab-g{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:22px;align-items:start}
-.screen{position:relative;aspect-ratio:16/9;width:100%;background:#0c0c10;border:4px solid var(--ink);display:block;padding:0;overflow:hidden}
-.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-.screen img[hidden]{display:none}
-#lab ol{list-style:none;display:flex;flex-direction:column;gap:6px}
-.st{display:flex;gap:10px;width:100%;text-align:left;padding:7px 10px;border:2px solid #d9d5c9;font:500 17px/1.25 var(--px)}
-.st b{color:#a87b00}
-.st[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.st[aria-pressed=true] b{color:var(--yel)}
-.lab-note{margin-top:12px;min-height:4.8em;border-left:4px solid var(--yel);padding-left:14px;font-size:15px}
-@media(max-width:860px){.lab-g{grid-template-columns:1fr;gap:14px}#lab ol{flex-direction:row;flex-wrap:wrap}#lab ol li{flex:none}.st{width:auto;font-size:16px}.st span{display:none}.st[aria-pressed=true] span{display:inline}}
-</style>
-<section class="sec" id="lab"><div class="wrap"><div class="head"><h2 data-t="lab.h">Bonus stage: AI banner workflow</h2></div>
-<p class="note" data-t="lab.p">A personal practice project: one launch banner, from references to final file, produced with AI tools. I direct the AI with references and written rules, check its output against the character designs, then assemble the result in layers.</p>
-<p class="src" data-t="lab.src">Character references are taken from the <a href="https://negi-lab.com/gamewiki/SevenKnightsReBirth/index.html" target="_blank" rel="noopener">Seven Knights Re:BIRTH wiki on negi-lab.com</a>. The characters belong to their owners. This is not official or commercial work.</p>
-<div class="tabs"></div>
-<div class="lab-g"><button type="button" class="screen" aria-label="Open full size" data-ta="aria-label:full"></button><div><ol></ol><p class="lab-note" aria-live="polite"></p></div></div></div></section>
 <script>
 (()=>{
 const T=[
@@ -334,10 +450,8 @@ function open(k){ti=k;tab=T[k];loaded=true;$$('.chip',sec).forEach((c,j)=>c.setA
    b.onclick=()=>{im.hidden=!im.hidden;b.setAttribute('aria-pressed',!im.hidden)}})}}
 T.forEach((t,k)=>{const c=el('button',$('.tabs',sec),{type:'button',className:'chip',textContent:g(t.name)});c.onclick=()=>open(k)});
 screen.onclick=()=>{if(!tab.steps)return;list=tab.steps.map(s=>full(s[0],g(s[1])));web=false;show(at);box.showModal()};
-$('#worlds').prepend(sec);
 /* load images only when the section is near */
 new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){open(0);o.disconnect()}},{rootMargin:'600px'}).observe(sec);
-window.labTile=()=>{const tile=el('a',$('#map'),{className:'stage bonus',href:'#lab'});el('b',tile,{textContent:'AI'});el('div',tile,{innerHTML:LANG==='vi'?'<span>Thưởng: làm banner với AI</span><small>Thực hành</small>':'<span>Bonus: AI workflow</span><small>Practice</small>'})};
 window.labLang=()=>{$$('.chip',sec).forEach((c,j)=>c.textContent=g(T[j].name));if(loaded){const keep=at,k=ti;open(k);if(tab.steps&&keep)pick(keep)}};
 setLang(pickLang(),false);
 })();
