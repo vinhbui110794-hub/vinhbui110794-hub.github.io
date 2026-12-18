@@ -60,11 +60,11 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 @media(max-width:860px){.hero .top{grid-template-columns:1fr;gap:56px;padding-top:56px;padding-bottom:64px}.photo{width:min(260px,72%);margin-right:16px}.stats .wrap{grid-template-columns:1fr}.stats .wrap>div,.stats .wrap>div+div{padding:18px 0;border-left:0;border-top:1px solid rgba(255,255,255,.12)}.stats .wrap>div:first-child{border-top:0}}
 
 /* sections */
-.sec{padding:104px 0}
+.sec{padding:96px 0}
 .sec h2{font-size:clamp(32px,4.4vw,52px)}
 .note{max-width:60ch;color:var(--mut);font-size:17px;margin-top:14px}
 .dark .note{color:#b9b6c2}
-@media(max-width:700px){.sec{padding:68px 0}}
+@media(max-width:700px){.sec{padding:64px 0}}
 
 .ab-g{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:88px;align-items:start;margin-top:36px}
 .ab-t p{max-width:58ch;color:#3b3942}
@@ -164,12 +164,12 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 .gal-more{margin-top:26px}
 
 /* case studies */
-.case{padding:104px 0}
+.case{padding:96px 0}
 .case-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:72px;align-items:start;margin-bottom:56px}
 .case h2{font-size:clamp(40px,6vw,76px);line-height:1.06}
 .case-k{margin-top:16px;font:600 17px/1.4 var(--sans)}
 .case-p p{max-width:56ch}.case-p p+p{margin-top:16px}
-@media(max-width:860px){.case-head{grid-template-columns:1fr;gap:28px;margin-bottom:40px}.case{padding:68px 0}}
+@media(max-width:860px){.case-head{grid-template-columns:1fr;gap:28px;margin-bottom:40px}.case{padding:64px 0}}
 .fig{display:block;overflow:hidden;border-radius:8px;padding:0;position:relative}
 .fig img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
 .fig:hover img{transform:scale(1.035)}
@@ -247,6 +247,15 @@ dialog::backdrop{background:rgba(10,10,14,.86);-webkit-backdrop-filter:blur(4px)
 .drive p{margin-top:6px;color:#cfccd8;font-size:15.5px}
 .drive .pill{flex:none;pointer-events:none}
 @media(max-width:860px){.game-g{grid-template-columns:1fr;gap:12px}.drive{flex-direction:column;align-items:flex-start;padding:26px 24px;gap:18px}}
+/* vertical rhythm: coloured bands 96, plain sections 80 with a hairline between neighbours */
+.sec.lt{padding:80px 0}
+.sec.lt+.sec.lt .wrap::before{content:"";display:block;height:1px;background:var(--line);margin:-80px 0 80px}
+.game-g{margin-top:40px}
+#web-body .grp{margin-top:40px}
+.taste{margin-top:48px;padding-top:28px}
+.blk{margin-top:64px}
+.blk:first-of-type{margin-top:56px}
+@media(max-width:700px){.sec.lt{padding:56px 0}.sec.lt+.sec.lt .wrap::before{margin:-56px 0 56px}.game-g{margin-top:30px}#web-body .grp{margin-top:30px}.blk{margin-top:52px}}
 /* Vietnamese stacked diacritics need more leading */
 html[lang=vi] h1,html[lang=vi] h2,html[lang=vi] h3{line-height:1.3}
 html[lang=vi] .over h2{line-height:1.24}
@@ -311,7 +320,7 @@ html[lang=vi] .taste b{line-height:1.4}
 <div class="lab-g"><button type="button" class="screen" aria-label="Open full size" data-ta="aria-label:full"></button><div><ol></ol><p class="lab-note" aria-live="polite"></p></div></div></div></section>
 
 
-<section class="sec" id="game"><div class="wrap"><h2 data-t="game.h">Game marketing</h2>
+<section class="sec lt" id="game"><div class="wrap"><h2 data-t="game.h">Game marketing</h2>
 <p class="note" data-t="game.p">Banners and key visuals for Korean game clients. Logos and brand marks are covered to respect client copyright. These games are no longer in operation, and the work is shown for reference only, not for commercial use.</p>
 <div class="game-g">
 <figure><button type="button" class="fig" data-w="game" data-n="24"></button><a class="pin" href="https://www.pinterest.com/pin/305189312259960339/" target="_blank" rel="noopener"><span data-t="pin.t">View on Pinterest</span><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></figure>
@@ -321,14 +330,13 @@ html[lang=vi] .taste b{line-height:1.4}
 <figure><button type="button" class="fig" data-w="game" data-n="102"></button><a class="pin" href="https://www.pinterest.com/lens-search/" target="_blank" rel="noopener"><span data-t="pin.t">View on Pinterest</span><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></figure>
 <figure><button type="button" class="fig" data-w="game" data-n="103"></button><a class="pin" href="https://www.pinterest.com/pin/795377984195854188/" target="_blank" rel="noopener"><span data-t="pin.t">View on Pinterest</span><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></figure>
 </div>
-<a class="drive" href="https://drive.google.com/file/d/1dZ00CxJLl8uIIYbFu4b93p7KZ4JYD1f_/view?usp=drive_link" target="_blank" rel="noopener"><div><h3 data-t="dr.h">Click to view the products on Google Drive</h3><p data-t="dr.p">A few examples are shown above. Open the file to see the products.</p></div><span class="pill solid" data-t="dr.b">Open Google Drive</span></a>
 </div></section>
 
-<section class="sec" id="web"><div class="wrap"><h2 data-t="web.h">Web design</h2>
+<section class="sec lt" id="web"><div class="wrap"><h2 data-t="web.h">Web design</h2>
 <p class="note" data-t="web.p">Long-page layouts for Japanese websites. Open a preview to read the whole page.</p>
 <div id="web-body"></div></div></section>
 
-<section class="sec" id="work"><div class="wrap"><h2 data-t="work.h">Ad banners</h2>
+<section class="sec lt" id="work"><div class="wrap"><h2 data-t="work.h">Ad banners</h2>
 <p class="note" data-t="work.p">Ad banners and posters for Vietnamese and Japanese clients. Open any piece to view it full size.</p>
 <div class="taste"><h3 data-t="taste.h">How I judge a banner</h3><ul>
 <li><b data-t="t1.h">One clear subject</b><span data-t="t1.d">Anything decorative that pulls focus away from it gets cut.</span></li>
@@ -339,14 +347,14 @@ html[lang=vi] .taste b{line-height:1.4}
 <div id="work-body"></div>
 </div></section>
 
-<section class="sec" id="path" style="padding-bottom:24px"><div class="wrap"><h2 data-t="path.h">My path</h2>
+<section class="sec lt" id="path"><div class="wrap"><h2 data-t="path.h">My path</h2>
 <ol class="steps">
 <li><time data-t="p1.t">2018 – 2019</time><h3>500 Bros Media</h3><em data-t="p1.h">Motion and video</em><p data-t="p1.d">Simple animation, effects and subtitles.</p></li>
 <li><time data-t="p2.t">2019 – 2020</time><h3>DS Group</h3><em data-t="p2.h">Print and billboards</em><p data-t="p2.d">Posters and billboards, and support for the marketing team's activities.</p></li>
 <li><time data-t="p3.t">2021 – now</time><h3>HiveLab Vina</h3><em data-t="p3.h">Game advertising</em><p data-t="p3.d">Ad banners, key art and other materials for Korean games and for products from Korean clients.</p></li>
 </ol></div></section>
 
-<section class="sec" id="skills" style="padding-top:24px"><div class="wrap"><h2 data-t="sk.h">Skills and tools</h2>
+<section class="sec lt" id="skills"><div class="wrap"><h2 data-t="sk.h">Skills and tools</h2>
 <div class="sk-g">
 <div><h3 data-t="inv.sw">Software</h3><div class="slots"><div class="slot" style="--c:#31A8FF" title="Photoshop">Ps</div><div class="slot" style="--c:#FF9A00" title="Illustrator">Ai</div><div class="slot" style="--c:#B8A4FF" title="After Effects">Ae</div><div class="slot" style="--c:#F07CFF" title="Premiere Pro">Pr</div><div class="slot" style="--c:#EA7600" title="Blender">Bl</div></div><p class="sw-names">Photoshop · Illustrator · After Effects · Premiere Pro · Blender</p></div>
 <div><h3 data-t="inv.ai">AI tools</h3><ul class="tags"><li style="--c:#8E7CFF">Midjourney</li><li style="--c:#FF5C8A">Magnific</li><li style="--c:#10A37F">ChatGPT</li></ul></div>
