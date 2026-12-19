@@ -40,7 +40,8 @@ button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
 .lang button{font:700 12.5px/1 var(--sans);padding:7px 12px;border-radius:999px;color:#c9c6d1}
 .lang button[aria-pressed=true]{background:var(--yel);color:var(--ink)}
 .hud .pill{padding:10px 18px;font-size:14px}
-@media(max-width:1180px){.hud nav{display:none}.hud .wrap{gap:12px}}
+.hud .wrap,.topbar .wrap{max-width:1360px}.hud .pill,.hud .lang{flex-shrink:0;white-space:nowrap}
+@media(max-width:1340px){.hud nav{display:none}.hud .wrap{gap:12px}}
 
 /* hero */
 .hero{position:relative;overflow:hidden}
@@ -451,14 +452,13 @@ html[lang=vi] .gp::before{content:"HƯỚNG DẪN"}
 <a href="tel:+84363614301"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 1.8h2.6l1.1 3-1.5 1.1a8 8 0 0 0 3.4 3.4l1.1-1.5 3 1.1v2.6a1.5 1.5 0 0 1-1.6 1.5A11.5 11.5 0 0 1 2 3.4 1.5 1.5 0 0 1 3.5 1.8z"/></svg>+84 36 361 4301</a>
 <span class="loc" data-t="tb.loc">Hà Nội, Vietnam</span></div></div>
 <header class="hud"><div class="wrap"><a class="me" href="#top">BÙI ANH VINH</a>
-<nav aria-label="Sections"><a href="#about" data-t="n.about">About</a><a href="#case-mom" data-t="n.cases">Branding</a><a href="#game" data-t="n.game">Game</a><a href="#lab" data-t="n.lab">AI workflow</a><a href="#case-milkil" data-t="n.pack">Packaging</a><a href="#web" data-t="n.web">Web</a><a href="#motion" data-t="n.motion">Motion</a><a href="#more" data-t="n.3d">3D</a><a href="#work" data-t="n.work">Banners</a><a href="#path" data-t="n.path">Path</a><a href="#contact" data-t="n.contact">Contact</a></nav>
 <div class="lang" role="group" aria-label="Language" data-ta="aria-label:lang"><button type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lang="vi" aria-label="Tiếng Việt" aria-pressed="false">VI</button></div>
 <button class="pill solid" data-cv data-t="cv">View CV</button></div><div class="xp" aria-hidden="true"><i></i></div></header>
 <main id="top">
 <section class="hero dark"><div class="wrap top">
 <div><h1>BÙI ANH VINH</h1><div class="role">Game Marketing Graphic Designer</div>
 <p data-t="hero.p">Banners, key visuals and motion for Korean game publishers, from brief to final files.</p>
-<div class="cta"><a class="pill solid" href="#game" data-t="hero.work">View work</a><a class="pill" href="#contact" data-t="hero.hire">Hire me</a></div></div>
+<div class="cta"><a class="pill solid" href="#about" data-t="hero.work">View work</a><a class="pill" href="mailto:vinhbui110794@gmail.com" data-t="hero.hire">Hire me</a></div></div>
 <div class="photo"><img src="img/me.jpg" alt="Portrait of Bùi Anh Vinh" data-ta="alt:photo"></div>
 </div>
 <div class="reel" aria-hidden="true"><a href="#game" tabindex="-1"><div class="rt" id="reel-t"></div></a></div>
